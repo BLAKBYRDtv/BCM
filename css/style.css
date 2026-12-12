@@ -470,3 +470,5 @@ ol.how,ul.give-ways,ul.dates{list-style:none;padding:0}
 .zoom-card .facts li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
 .zoom-card .facts .k{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
 .zoom-card .facts .v{color:#fff;font-size:18px;letter-spacing:0;font-variant-numeric:tabular-nums;text-align:right}
+.dates a{color:var(--gold-hi);text-decoration:underline;text-underline-offset:3px}.post-addr a{color:var(--gold-hi)}
+.post-flyer{margin:28px 0;max-width:520px}.post-flyer img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line)}

@@ -10,6 +10,24 @@ FLY_GO='Grand Opening and Church Fellowship flyer. Celebrating the official laun
 FLY_XM="Christmas Holiday Fellowship flyer. BCM Leadership Team, you're invited. Saturday, December 19, 2026, 5:00 PM, at Pasta Bella Italian-American Family Grill. Hosted by the BCM Executive Board Team. December birthdays and anniversaries: join us as we celebrate our December honorees. See you there, and Merry Christmas to you all."
 HOME_ALT='The new Believers Choice Ministries church building in Union City: a red brick chapel with a white gable entrance, a white cross on the roof, and a wide lawn framed by tall trees'
 POSTS=[
+
+ dict(slug='building-fund',kind='Building Fund',date='December 12, 2026',iso='2026-12-12',noindex=True,
+  title='Help us build our new church home',h='Help us build our <em>new church home</em>',
+  desc='Believers Choice Ministries has a new home in Union City, GA. A gift of $5, $10, or whatever you can give helps us open the doors on January 23.',
+  img='img/new-home.jpg',imgw=810,imgh=256,alt=HOME_ALT,flyer=False,
+  body=f'''<p class="lead">God has given Believers Choice Ministries its first church home, at 5069 Highpoint Rd in Union City, Georgia. Now we are asking our friends and family to help us finish the work and open the doors.</p>
+<p>We know this is a hard season for many families. That is why no gift is too small. <b>$5, $10, $25, or whatever you can give</b> helps with the building, the grand opening on Saturday, January 23, and the ministry that will grow from this place.</p>
+<ul class="amounts" aria-label="Suggested gifts"><li>$5</li><li>$10</li><li>$25</li><li>$50</li><li>Whatever you can</li></ul>
+<h2>Ways to give</h2>
+<div class="ways">
+<div class="way"><h3>Givelify</h3><p>Give securely on our verified Givelify page.</p>{btn("https://www.givelify.com/donate/MTk0OTMxOQ==/selection","Give on Givelify",True)}</div>
+<div class="way"><h3>Cash App</h3><p>Send to <b>$BCMoffering</b>.</p>{btn("https://cash.app/$BCMoffering","Open Cash App")}</div>
+<div class="way"><h3>Zelle</h3><p>Send to <b>info@believerschoiceministries.org</b> from your bank&rsquo;s app.</p><button type="button" class="btn" data-copy="info@believerschoiceministries.org">Copy Zelle email</button></div>
+<div class="way"><h3>Mail a check</h3><p>Payable to Believers Choice Ministries<br><b>75 Washington St., Unit 1004<br>Fairburn, GA 30213-3609</b></p></div>
+</div>
+<p class="memo">Please add <b>&ldquo;Building Fund&rdquo;</b> in the note or memo line so your gift goes to the new home.</p>
+<p class="small">Believers Choice Ministries, Inc. is a church and tax-exempt nonprofit organization. Gifts are tax-deductible to the extent allowed by law. Gifts made by December 31 count toward 2026. Questions? Email <a href="mailto:info@believerschoiceministries.org">info@believerschoiceministries.org</a>.</p>
+<p>&ldquo;Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver.&rdquo; <span class="ref">2 Corinthians 9:7 (KJV)</span></p>'''),
  dict(slug='grand-opening',kind='Event',date='December 12, 2026',iso='2026-12-12',
   title='Grand Opening & Church Fellowship',h='Grand Opening &amp; <em>Church Fellowship</em>',
   desc='Saturday, January 23, 2027, 12 to 3 PM at our new home, 5069 Highpoint Rd, Union City, GA. Food, fun, fellowship and a few surprises!',
@@ -59,7 +77,7 @@ TPL='''<!doctype html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} | Believers Choice Ministries</title>
 <meta name="description" content="{desc}">
-<link rel="canonical" href="{url}">
+{robots}<link rel="canonical" href="{url}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Believers Choice Ministries">
 <meta property="og:title" content="{title}">
@@ -95,7 +113,8 @@ function copy(){{if(navigator.clipboard)navigator.clipboard.writeText(url).then(
 var s=document.querySelector('[data-share]');
 if(!navigator.share)s.hidden=true;
 s.addEventListener('click',function(){{navigator.share({{title:title,url:url}}).catch(function(){{}})}});
-document.querySelector('[data-copylink]').addEventListener('click',copy);}})();
+document.querySelector('[data-copylink]').addEventListener('click',copy);
+document.querySelectorAll('[data-copy]').forEach(function(b){{b.addEventListener('click',function(){{var v=b.getAttribute('data-copy');if(navigator.clipboard)navigator.clipboard.writeText(v).then(function(){{say('Copied: '+v)}},function(){{say(v)}});else say(v)}})}});}})();
 </script>
 </body>
 </html>
@@ -107,6 +126,6 @@ for p in POSTS:
         cls='flyer' if p['flyer'] else 'photo'
         fig=f'<figure class="{cls}"><img src="../../{p["img"]}" alt="{html.escape(p["alt"],quote=True)}" width="{p["imgw"]}" height="{p["imgh"]}"></figure>'
     d=os.path.join(ROOT,'news',p['slug']); os.makedirs(d,exist_ok=True)
-    out=TPL.format(BASE=BASE,url=url,figure=fig,title=html.escape(p['title']),desc=html.escape(p['desc'],quote=True),**{k:v for k,v in p.items() if k not in('title','desc')})
+    out=TPL.format(BASE=BASE,url=url,figure=fig,robots=('<meta name="robots" content="noindex">\n' if p.get('noindex') else ''),title=html.escape(p['title']),desc=html.escape(p['desc'],quote=True),**{k:v for k,v in p.items() if k not in('title','desc','noindex')})
     open(os.path.join(d,'index.html'),'w',encoding='utf-8').write(out)
 print('built',len(POSTS))

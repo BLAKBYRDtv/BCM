@@ -43,7 +43,8 @@ function copy(){if(navigator.clipboard)navigator.clipboard.writeText(url).then(f
 var s=document.querySelector('[data-share]');
 if(!navigator.share)s.hidden=true;
 s.addEventListener('click',function(){navigator.share({title:title,url:url}).catch(function(){})});
-document.querySelector('[data-copylink]').addEventListener('click',copy);})();
+document.querySelector('[data-copylink]').addEventListener('click',copy);
+document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-copy');if(navigator.clipboard)navigator.clipboard.writeText(v).then(function(){say('Copied: '+v)},function(){say(v)});else say(v)})});})();
 </script>
 </body>
 </html>

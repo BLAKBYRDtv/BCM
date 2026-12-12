@@ -34,3 +34,14 @@ figure.flyer{max-width:540px}
 footer{text-align:center;color:var(--mist);font-size:15px;padding:30px 22px 50px;border-top:1px solid var(--line)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 a[href^="tel:"]{white-space:nowrap}
+
+.amounts{list-style:none;padding:0;margin:24px 0;display:flex;flex-wrap:wrap;gap:10px}
+.amounts li{padding:12px 20px;border:1px solid var(--gold);border-radius:99px;color:#fff;font-family:"Bodoni Moda",Georgia,serif;font-size:22px}
+.ways{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px}
+.way{padding:20px 22px;border:1px solid var(--line);border-radius:12px;background:rgba(11,37,89,.45)}
+.way h3{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:24px;margin:0 0 6px;color:#fff}
+.way p{margin:0 0 14px}
+.memo{margin-top:24px;padding:16px 20px;border-left:4px solid var(--gold);background:rgba(217,172,69,.1);color:#fff}
+.small{font-size:15px;color:var(--mist)}
+.ref{display:block;margin-top:6px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+@media (max-width:640px){.ways{grid-template-columns:1fr}}

@@ -1,6 +1,6 @@
 # Believers Choice Ministries website
 
-Launch site for Believers Choice Ministries, Inc. (Fayetteville, Georgia).
+Launch site for Believers Choice Ministries, Inc. (Union City, Georgia).
 Plain HTML, CSS and JavaScript. No build step.
 
 ## Run locally

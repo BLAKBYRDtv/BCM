@@ -1,0 +1,36 @@
+:root{--bg:#050b1f;--navy:#0b2559;--gold:#d9ac45;--hi:#f8e3a0;--ink:#eef1f8;--mist:#c3cce6;--line:rgba(217,172,69,.3)}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;min-height:100vh;background:var(--bg) radial-gradient(ellipse 120% 900px at 50% 0,#0b1d47 0,var(--bg) 100%) no-repeat;color:var(--ink);font:18px/1.7 "Hanken Grotesk",system-ui,sans-serif}
+a{color:var(--hi)}
+:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;background:var(--hi);color:#1a1203;padding:10px 16px;border-radius:6px;font-weight:700;z-index:9}.skip:focus{top:12px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;max-width:1000px;margin:0 auto;padding:22px}
+.top nav{display:flex;gap:22px}.top nav a{color:var(--ink);text-decoration:none;font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding:10px 0}
+.top nav a:hover{color:var(--hi)}
+main{max-width:760px;margin:0 auto;padding:30px 22px 70px}
+.meta{font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
+h1{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:clamp(36px,6vw,60px);line-height:1.1;margin:0 0 28px;color:#fff}
+h1 em{color:var(--gold);font-style:italic}
+h2{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:28px;margin:36px 0 6px;color:#fff}
+.lead{font-size:21px;color:#fff}
+p{color:#d6ddf2}
+p a,footer a{text-decoration:underline;text-underline-offset:3px}
+figure{margin:28px 0}figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line)}
+figure.flyer{max-width:540px}
+.facts{font-style:normal;margin:26px 0;padding:20px 24px;border-left:4px solid var(--gold);background:rgba(217,172,69,.1);font-size:20px;line-height:1.55;color:#fff}
+.facts b{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:26px}
+.honor{list-style:none;padding:0;margin:26px 0;display:grid;gap:12px}
+.honor li{padding:18px 22px;border:1px solid var(--line);border-radius:10px;background:rgba(11,37,89,.45)}
+.honor span{display:block;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.honor b{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:28px;color:#fff}
+.row,.share{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:28px}
+.share{padding-top:26px;border-top:1px solid var(--line);margin-top:40px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 24px;border-radius:99px;border:1px solid var(--gold);background:transparent;color:#fff;font:600 13px/1 "Hanken Grotesk",sans-serif;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.btn.gold,[data-share]{background:linear-gradient(135deg,#c98a1e,#f8e3a0 55%,#d9ac45);color:#1a1203;border-color:transparent}
+.btn:hover{border-color:var(--hi)}
+.status{margin:0;color:var(--hi);font-size:15px;flex-basis:100%}
+footer{text-align:center;color:var(--mist);font-size:15px;padding:30px 22px 50px;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+a[href^="tel:"]{white-space:nowrap}

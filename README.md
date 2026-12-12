@@ -11,16 +11,21 @@ then open http://localhost:8000
 `brand/index.html` is the brand presentation (animated logo, colors, fonts, templates) with downloads in `brand/downloads/`. Open it at `/brand/` on the live site.
 
 ## Structure
-- `index.html`: all pages (hash-routed: #home, #story, #pastor, #first-lady, #ministries, #discipleship, #watch, #events, #community, #give, #connect)
+- `index.html`: all pages (hash-routed: #home, #story, #pastor, #first-lady, #ministries, #discipleship, #watch (Watch Live, also #live), #news, #events, #community, #give, #connect). News posts have their own anchors, e.g. #news-new-home
+- `broadcast/`: private (noindex) checklist for going live from Zoom to YouTube
+
+## Live services
+- Sundays 10:00 AM ET. Zoom: https://zoom.us/j/95136215552. YouTube: @BelieversCM (channel UCF-4Ymmv69XJU2h-Jk0tjYQ)
+- Watch Live embeds the channel's live stream; Zoom's "Live on YouTube" sends the service there
+- Skipped Sundays: edit `SKIP` at the top of `js/app.js`
 - `css/style.css`, `js/app.js`
 - `img/`: optimized photos and logo
 
 ## Before launch
 - Confirm the contact email domain matches the church domain (info@believerschoiceministries.org)
-- Add online giving details, contact info, and service times
 - Confirm ministry descriptions with Pastor Derek
 - Set `og:image` in `index.html` to the full URL of `img/og-share.png` once the domain is live (link previews need an absolute address)
-- Phone number and street address are intentionally left off until the church confirms them
+- Phone number is intentionally left off until the church confirms it
 
 ## Motion & 3D layer
 - `src/scene.js` is the Three.js scene (gold cross, rays, motes). Bundle it into `js/scene.js` with esbuild:

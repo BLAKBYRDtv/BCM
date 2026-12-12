@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Believers Choice Ministries</title>
 <meta name="theme-color" content="#050b1f">
-<meta name="description" content="Believers Choice Ministries, Fayetteville, Georgia. People, Purpose, Kingdom Impact. Join us online via Zoom.">
+<meta name="description" content="Believers Choice Ministries, Fayetteville, Georgia. People, Purpose, Kingdom Impact. Sundays at 10:00 AM ET, live on Zoom and YouTube. New church home coming January 2027.">
 <link rel="icon" type="image/png" sizes="64x64" href="img/favicon-64.png">
 <link rel="icon" type="image/png" sizes="512x512" href="img/favicon-512.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Believers Choice Ministries">
-<meta property="og:description" content="People, Purpose, Kingdom Impact. Join us online via Zoom. Fayetteville, Georgia.">
+<meta property="og:description" content="People, Purpose, Kingdom Impact. Sundays at 10:00 AM ET, live on Zoom and YouTube. New church home coming January 2027.">
 <meta property="og:image" content="img/og-share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,6 +21,7 @@
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -40,12 +41,13 @@
     <nav class="navlinks" aria-label="Primary">
       <a href="#story" data-nav="story">Our Story</a>
       <a href="#ministries" data-nav="ministries">Ministries</a>
-      <a href="#watch" data-nav="watch">Watch</a>
+      <a href="#watch" data-nav="watch">Watch Live</a>
+      <a href="#news" data-nav="news">News</a>
       <a href="#events" data-nav="events">Events</a>
       <a href="#give" data-nav="give">Give</a>
     </nav>
     <div class="row" style="gap:12px;flex-wrap:nowrap">
-      <a href="#connect" class="btn gold hide-sm" style="padding:12px 22px;font-size:12px">Join Us</a>
+      <a href="#watch" class="btn gold hide-sm" style="padding:12px 22px;font-size:12px">Watch Live</a>
       <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu"><span>Menu</span><i></i></button>
     </div>
   </div>
@@ -61,21 +63,22 @@
       <a href="#first-lady"><small>About</small>First Lady Lisa Griffin</a>
       <a href="#ministries"><small>Grow</small>Ministries</a>
       <a href="#discipleship"><small>Grow</small>Discipleship</a>
-      <a href="#watch"><small>Online</small>Watch</a>
+      <a href="#watch"><small>Online</small>Watch Live</a>
+      <a href="#news"><small>Updates</small>News</a>
       <a href="#events"><small>Gather</small>Events</a>
       <a href="#community"><small>Serve</small>Community</a>
       <a href="#give"><small>Sow</small>Give</a>
       <a href="#connect"><small>Reach</small>Connect</a>
     </nav>
     <aside class="menu-side">
-      <div class="blk"><h4>Worship With Us</h4><p style="color:#fff;font-size:20px">Online via Zoom<br>Until we have a home location</p><a href="#connect" style="color:var(--gold-hi)">Join us &rarr;</a></div>
-      <div class="blk"><h4>Find us</h4><p style="color:var(--mist)">Believers Choice Ministries, Inc.<br>Fayetteville, Georgia<br><span style="user-select:all">info@believerschoiceministries.org</span></p></div>
+      <div class="blk"><h4>Worship With Us</h4><p style="color:#fff;font-size:20px">Sundays &middot; 10:00 AM ET<br>Live on Zoom &amp; YouTube</p><a href="#watch" style="color:var(--gold-hi)">Watch live &rarr;</a></div>
+      <div class="blk"><h4>Our new home &middot; Jan 2027</h4><p style="color:var(--mist)">5069 Highpoint Rd<br>Union City, GA 30291<br><span style="user-select:all">info@believerschoiceministries.org</span></p></div>
       <div class="blk"><div class="menu-verse">&ldquo;Behold, I am doing a new thing; now it springs forth, do you not perceive it?&rdquo;<br><span style="font-family:var(--font-body);font-style:normal;font-size:11px;letter-spacing:.3em;color:var(--gold)">ISAIAH 43:19</span></div></div>
     </aside>
   </div>
 </div>
 
-<main>
+<main id="main" tabindex="-1">
 
 <!-- ============ HOME ============ -->
 <section class="page" data-page="home">
@@ -88,15 +91,29 @@
       <h1 class="rv d1 shine" data-shine><span class="ital">Behold, I am doing</span>a new thing.</h1>
       <p class="sub rv d2">Founder and Senior Pastor <b>Derek Griffin</b> and First Lady <b>Lisa Griffin</b> invite you to the beginning of a ministry built on <b>people, purpose, and Kingdom impact</b>.</p>
       <div class="row rv d3">
-        <a class="btn gold" href="#connect" data-magnet>Join us <span class="arr"></span></a>
-        <a class="btn line" href="#story" data-magnet>Our story</a>
+        <a class="btn gold" href="#watch" data-magnet>Worship live <span class="arr"></span></a>
+        <a class="btn line" href="#news-new-home" data-magnet>Our new home</a>
       </div>
       <div class="scripture-chip rv d3">&ldquo;Behold, I am doing a new thing; now it springs forth, do you not perceive it?&rdquo;<cite>Isaiah 43:19 &middot; ESV</cite></div>
     </div>
-    <div class="count-label">Worship with us</div>
-    <div class="count" data-countdown aria-live="off"><div><b data-d>--</b><span>Days</span></div><div><b data-h>--</b><span>Hours</span></div><div><b data-m>--</b><span>Min</span></div><div><b data-s>--</b><span>Sec</span></div></div>
+    <div class="count-label" data-next-label>Next service &middot; Sunday 10:00 AM ET</div>
+    <div class="count" data-countdown aria-hidden="true"><div><b data-d>--</b><span>Days</span></div><div><b data-h>--</b><span>Hours</span></div><div><b data-m>--</b><span>Min</span></div><div><b data-s>--</b><span>Sec</span></div></div>
     <div class="scrollcue"></div>
   </div>
+
+  <div class="notice-wrap" data-holiday><div class="wrap"><p class="notice" role="note"><b>Holiday schedule:</b> No Sunday services on December&nbsp;27 or January&nbsp;3. Worship resumes online <b>Sunday, January&nbsp;10 at 10:00&nbsp;AM&nbsp;ET</b> on Zoom and YouTube.</p></div></div>
+  <section class="sec news-teaser" aria-labelledby="home-news-h">
+    <div class="wrap news-feature">
+      <figure class="lit rv" data-lit style="--img:url(../img/new-home.jpg)"><img src="img/new-home.jpg" alt="The new Believers Choice Ministries church building: a red brick chapel with a white cross on the roof, set on a green lawn with tall trees" loading="lazy" width="810" height="256"></figure>
+      <div>
+        <div class="eyebrow rv">News &middot; Coming January 2027</div>
+        <h2 class="h2 rv d1" id="home-news-h" style="margin-top:18px">BCM has a new <span class="ital gold-text">church home.</span></h2>
+        <p class="lead rv d2">5069 Highpoint Rd, Union City, GA 30291. Grand opening details are coming soon.</p>
+        <div class="row rv d3" style="margin-top:26px"><a class="btn gold" href="#news-new-home" data-magnet>Read the news <span class="arr"></span></a><a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=5069%20Highpoint%20Rd%2C%20Union%20City%2C%20GA%2030291" target="_blank" rel="noopener" data-magnet>Get directions<span class="sr-only"> (opens in a new tab)</span></a></div>
+      </div>
+    </div>
+  </section>
+
 
   <div class="marq" aria-hidden="true"><div class="marq-track" data-marquee></div></div>
 
@@ -490,35 +507,84 @@
 </section>
 
 <!-- ============ WATCH ============ -->
-<section class="page" data-page="watch">
+<section class="page" data-page="watch" aria-labelledby="watch-h">
   <div class="phero"><div class="wrap">
-    <div class="eyebrow rv">Watch</div>
-    <h1 class="rv d1">Worship from <span class="ital gold-text">anywhere.</span></h1>
-    <p class="lead rv d2">Our services are online via Zoom until we have a home location. Reach out and we will send you the link.</p>
+    <div class="eyebrow rv">Watch live</div>
+    <h1 class="rv d1" id="watch-h">Worship from <span class="ital gold-text">anywhere.</span></h1>
+    <p class="lead rv d2">Every Sunday at 10:00 AM Eastern, live on Zoom and YouTube.</p>
+    <p class="live-status rv d3" data-live-status role="status"><span class="dot" aria-hidden="true"></span><span data-live-text>Next service: Sunday at 10:00 AM ET</span></p>
   </div></div>
-  <section class="sec" style="padding-top:30px">
-    <div class="wrap">
-      <div class="event">
-        <figure class="lit rv" data-lit style="--img:url(../img/couple.jpg)"><img src="img/couple.jpg" alt="Pastor Derek and First Lady Lisa Griffin" loading="lazy"></figure>
-        <div>
-          <div class="eyebrow rv">Worship with us</div>
-          <h2 class="h2 rv d1" style="margin-top:20px;font-size:clamp(36px,5vw,70px)">Join us <span class="gold-text ital">online</span></h2>
-          <div class="when rv"><div><small>Where</small><b>Zoom</b></div><div><small>Join</small><b>Request the link</b></div></div>
-          <p class="lead rv">We look forward to serving everyone in the Spirit and Love of Jesus Christ.</p>
-          <div class="row rv" style="margin-top:30px"><a class="btn gold" href="#connect" data-magnet>Join us <span class="arr"></span></a></div>
+  <div class="notice-wrap" data-holiday><div class="wrap"><p class="notice" role="note"><b>Holiday schedule:</b> No Sunday services on December&nbsp;27 or January&nbsp;3. Worship resumes online <b>Sunday, January&nbsp;10 at 10:00&nbsp;AM&nbsp;ET</b>.</p></div></div>
+  <section class="sec" style="padding-top:30px" aria-labelledby="yt-h">
+    <div class="wrap live-grid">
+      <div class="rv">
+        <h2 class="h3" id="yt-h">Watch on YouTube</h2>
+        <div class="player">
+          <iframe data-src="https://www.youtube.com/embed/live_stream?channel=UCF-4Ymmv69XJU2h-Jk0tjYQ&amp;cc_load_policy=1" title="Believers Choice Ministries live service on YouTube" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </div>
+        <p class="note-sm">The player goes live when the service starts. If it says the stream is offline, the service has not started yet. Captions can be turned on with the CC button in the player.</p>
+        <div class="row" style="margin-top:18px"><a class="btn line" href="https://www.youtube.com/@BelieversCM" target="_blank" rel="noopener" data-magnet>Open our YouTube channel<span class="sr-only"> (opens in a new tab)</span></a><a class="btn line" href="https://www.youtube.com/@BelieversCM?sub_confirmation=1" target="_blank" rel="noopener" data-magnet>Subscribe<span class="sr-only"> (opens in a new tab)</span></a></div>
       </div>
-      <div class="how">
-        <article class="card rv" data-glow><small>Step 1</small><h3>Request</h3><p>Tell us who you are on the Connect page.</p></article>
-        <article class="card rv d1" data-glow><small>Step 2</small><h3>Receive</h3><p>Our team sends you the Zoom invitation.</p></article>
-        <article class="card rv d2" data-glow><small>Step 3</small><h3>Join</h3><p>Log in a few minutes early and worship with us.</p></article>
-      </div>
+      <aside class="card zoom-card rv d1" data-glow aria-labelledby="zoom-h">
+        <small>Join the service</small>
+        <h2 class="h3" id="zoom-h">Worship with us on Zoom</h2>
+        <p>Be in the room with the church family: see, hear, and greet one another.</p>
+        <ul class="facts">
+          <li><span class="k">When</span> <span class="v">Sundays, 10:00 AM ET</span></li>
+          <li><span class="k">Meeting ID</span> <span class="v">951 3621 5552</span></li>
+        </ul>
+        <div class="row" style="margin-top:22px"><a class="btn gold" href="https://zoom.us/j/95136215552" target="_blank" rel="noopener" data-magnet>Join on Zoom<span class="sr-only"> (opens in a new tab)</span><span class="arr" aria-hidden="true"></span></a></div>
+        <button type="button" class="linkbtn" data-copy="951 3621 5552" data-copy-label="Zoom meeting ID">Copy meeting ID</button>
+        <span class="note" role="status" data-copy-note></span>
+      </aside>
     </div>
   </section>
-  <section class="sec navy">
+  <section class="sec navy" aria-labelledby="how-h">
     <div class="wrap">
-      <div class="eyebrow rv">Message library</div>
-      <div class="empty rv" style="margin-top:34px"><h3>Messages are coming soon.</h3><p>Sermons and teaching from Pastor Derek will be posted here.</p></div>
+      <h2 class="eyebrow rv" id="how-h">First time on Zoom?</h2>
+      <ol class="how steps-list">
+        <li class="card rv" data-glow><small>Step 1</small><h3>Tap Join on Zoom</h3><p>On a phone, the Zoom app opens. On a computer, you can join from your web browser.</p></li>
+        <li class="card rv d1" data-glow><small>Step 2</small><h3>Enter your name</h3><p>Use the name you want the church family to see.</p></li>
+        <li class="card rv d2" data-glow><small>Step 3</small><h3>Arrive a little early</h3><p>Log in around 9:50 AM so you are settled when worship begins.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section class="sec" aria-labelledby="lib-h">
+    <div class="wrap">
+      <h2 class="eyebrow rv" id="lib-h">Message library</h2>
+      <div class="empty rv" style="margin-top:34px"><h3>Past services live on YouTube.</h3><p>Every broadcast is saved to our channel, <a href="https://www.youtube.com/@BelieversCM/streams" target="_blank" rel="noopener" style="color:var(--gold-hi)">@BelieversCM<span class="sr-only"> (opens in a new tab)</span></a>. Sign in and subscribe so you are notified when we go live.</p></div>
+    </div>
+  </section>
+  <div data-cta></div>
+</section>
+
+<!-- ============ NEWS ============ -->
+<section class="page" data-page="news" aria-labelledby="news-h">
+  <div class="phero"><div class="wrap">
+    <div class="eyebrow rv">News</div>
+    <h1 class="rv d1" id="news-h">What God is <span class="ital gold-text">doing.</span></h1>
+  </div></div>
+  <section class="sec" style="padding-top:30px">
+    <div class="wrap news-list">
+      <article class="post rv" id="news-new-home" aria-labelledby="post1-h" tabindex="-1">
+        <p class="post-meta"><time datetime="2026-12-12">December 12, 2026</time> &middot; Announcement</p>
+        <h2 class="h2" id="post1-h">BCM has a new <span class="ital gold-text">church home!</span></h2>
+        <figure class="post-img"><img src="img/new-home.jpg" alt="The new Believers Choice Ministries church building in Union City: a red brick chapel with a white gable entrance, a white cross on the roof, and a wide lawn framed by tall trees" loading="lazy" width="810" height="256"></figure>
+        <p class="lead">God has opened a door. Beginning in January 2027, Believers Choice Ministries will gather in our first physical home.</p>
+        <address class="post-addr"><b>5069 Highpoint Rd</b><br>Union City, GA 30291</address>
+        <p>This is the &ldquo;new thing&rdquo; we have been praying over since our first service. Thank you to everyone who gave, prayed, and worshipped with us online while we waited.</p>
+        <h3>Grand opening details coming soon</h3>
+        <p>First Lady Lisa Griffin is forming the Grand Opening Planning Committee to coordinate the date, time, special guests, and entertainment. We will post the date here and on YouTube and Facebook as soon as it is set.</p>
+        <h3>Until then, worship continues online</h3>
+        <p>Join us every Sunday at 10:00 AM ET on Zoom or YouTube. There are no services on December 27 or January 3; worship resumes online on Sunday, January 10.</p>
+        <div class="row" style="margin-top:28px"><a class="btn gold" href="https://www.google.com/maps/search/?api=1&amp;query=5069%20Highpoint%20Rd%2C%20Union%20City%2C%20GA%2030291" target="_blank" rel="noopener" data-magnet>Get directions<span class="sr-only"> (opens in a new tab)</span></a><a class="btn line" href="#give" data-magnet>Help lay the cornerstone</a></div>
+      </article>
+      <article class="post rv" id="news-holiday" aria-labelledby="post2-h" tabindex="-1">
+        <p class="post-meta"><time datetime="2026-12-12">December 12, 2026</time> &middot; Schedule</p>
+        <h2 class="h3" id="post2-h">Holiday break: no Sunday services December 27 and January 3</h2>
+        <p>Worship resumes online <b>Sunday, January 10, 2027 at 10:00 AM ET</b>, live on Zoom and YouTube. Use the break to subscribe to our YouTube channel, <a href="https://www.youtube.com/@BelieversCM" target="_blank" rel="noopener" style="color:var(--gold-hi)">@BelieversCM<span class="sr-only"> (opens in a new tab)</span></a>, and follow Believers Choice Ministries on Facebook.</p>
+        <div class="row" style="margin-top:22px"><a class="btn line" href="#watch" data-magnet>How to watch</a></div>
+      </article>
     </div>
   </section>
   <div data-cta></div>
@@ -537,10 +603,10 @@
         <div>
           <div class="eyebrow rv">Worship with us</div>
           <h2 class="h2 rv d1" style="margin-top:20px;font-size:clamp(36px,5vw,70px)">Join us <span class="gold-text ital">on Zoom</span></h2>
-          <div class="when rv"><div><small>Where</small><b>Online via Zoom</b></div><div><small>Join</small><b>Request the link</b></div></div>
-          <p class="lead rv">Founder and Senior Pastor Derek Griffin and First Lady Lisa Griffin welcome you to worship with Believers Choice Ministries online via Zoom, until we have a home location.</p>
+          <div class="when rv"><div><small>When</small><b>Sundays, 10:00 AM ET</b></div><div><small>Where</small><b>Zoom &amp; YouTube</b></div><div><small>New home</small><b>January 2027</b></div></div>
+          <p class="lead rv">Founder and Senior Pastor Derek Griffin and First Lady Lisa Griffin welcome you to worship with Believers Choice Ministries live on Zoom and YouTube. In January 2027 we move into our new church home at 5069 Highpoint Rd, Union City, GA.</p>
           <div class="pull rv" style="font-size:22px">Behold, I am doing a new thing; now it springs forth, do you not perceive it?<cite>Isaiah 43:19 &middot; ESV</cite></div>
-          <div class="row rv"><a class="btn gold" href="#connect" data-magnet>Join us <span class="arr"></span></a></div>
+          <div class="row rv"><a class="btn gold" href="#watch" data-magnet>Worship live <span class="arr"></span></a><a class="btn line" href="#news-new-home" data-magnet>New home news</a></div>
         </div>
       </div>
     </div>
@@ -548,7 +614,12 @@
   <section class="sec navy">
     <div class="wrap">
       <div class="eyebrow rv">What&rsquo;s next</div>
-      <div class="empty rv" style="margin-top:34px"><h3>More dates are coming.</h3><p>Check back for upcoming gatherings, classes, and community events.</p></div>
+      <ul class="dates rv" style="margin-top:34px">
+        <li><time datetime="2026-12-27">Sun, Dec 27</time><span>No service (holiday break)</span></li>
+        <li><time datetime="2027-01-03">Sun, Jan 3</time><span>No service (holiday break)</span></li>
+        <li><time datetime="2027-01-10">Sun, Jan 10</time><span>Worship resumes online, 10:00 AM ET</span></li>
+        <li><time datetime="2027-01">January 2027</time><span>Grand opening at our new home. Date coming soon.</span></li>
+      </ul>
     </div>
   </section>
   <div data-cta></div>
@@ -599,11 +670,16 @@
       <div class="pull rv" style="font-size:clamp(26px,3.6vw,48px);max-width:900px">Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver.<cite>2 Corinthians 9:7 &middot; KJV</cite></div>
       <p class="lead rv" style="margin-top:36px">Your generosity helps Believers Choice Ministries disciple, inspire, and empower people for Kingdom living, and serve our community from day one.</p>
       <div class="give-panel rv" data-glow>
-        <small>Tithes &amp; offerings</small>
-        <h2>Give online, securely.</h2>
-        <p data-give-note>Online giving is being set up. Reach out and we will make sure you are among the first to know.</p>
-        <div class="row"><a class="btn gold" href="#connect" data-give data-magnet>Giving link coming soon <span class="arr"></span></a></div>
+        <small>Laying the BCM Cornerstone</small>
+        <h2 id="give-h">Ways to give</h2>
+        <p>Give from your heart to support our ministry&rsquo;s operating budget for our official launch and help secure our first physical home.</p>
       </div>
+      <ul class="give-ways" aria-labelledby="give-h">
+        <li class="card rv" data-glow><span class="gw-ic" aria-hidden="true">G</span><div><h3>Givelify</h3><p>In the Givelify app or website, search for <b>Believers Choice Ministries</b>.</p><a class="btn line sm" href="https://www.givelify.com/" target="_blank" rel="noopener">Open Givelify<span class="sr-only"> (opens in a new tab)</span></a></div></li>
+        <li class="card rv d1" data-glow><span class="gw-ic" aria-hidden="true">Z</span><div><h3>Zelle</h3><p>Send to <b>info@believerschoiceministries.org</b> from your bank&rsquo;s app.</p><button type="button" class="btn line sm" data-copy="info@believerschoiceministries.org" data-copy-label="Zelle email">Copy Zelle email</button><span class="note" role="status" data-copy-note></span></div></li>
+        <li class="card rv d2" data-glow><span class="gw-ic" aria-hidden="true">$</span><div><h3>Cash App</h3><p>Send to <b>$BCMoffering</b>.</p><a class="btn line sm" href="https://cash.app/$BCMoffering" target="_blank" rel="noopener">Open Cash App<span class="sr-only"> (opens in a new tab)</span></a></div></li>
+        <li class="card rv d3" data-glow><span class="gw-ic" aria-hidden="true">&#9993;</span><div><h3>Mail a check</h3><p>Payable to Believers Choice Ministries:<br><b>75 Washington St., Unit 1004<br>Fairburn, GA 30213</b></p><button type="button" class="btn line sm" data-copy="75 Washington St., Unit 1004, Fairburn, GA 30213" data-copy-label="Mailing address">Copy address</button><span class="note" role="status" data-copy-note></span></div></li>
+      </ul>
       <div class="cards three" style="margin-top:28px">
         <article class="card rv" data-glow><small>01</small><h3>Disciple</h3><p>Teaching, mentorship, and discipleship that help people follow Christ with confidence.</p></article>
         <article class="card rv d1" data-glow><small>02</small><h3>Serve</h3><p>Community outreach and care for families in Fayetteville and beyond.</p></article>
@@ -621,7 +697,7 @@
   <div class="phero"><div class="wrap">
     <div class="eyebrow rv">Connect</div>
     <h1 class="rv d1">You&rsquo;re <span class="ital gold-text">invited.</span></h1>
-    <p class="lead rv d2">Join us on Zoom, ask for prayer, or tell us how you would like to serve.</p>
+    <p class="lead rv d2">Worship with us live, ask for prayer, or tell us how you would like to serve.</p>
   </div></div>
   <section class="sec" style="padding-top:30px">
     <div class="wrap connect-grid" id="connectGrid">
@@ -632,7 +708,7 @@
           <div class="row" style="margin:16px 0 34px"><button type="button" class="btn line" id="copyEmail" data-magnet>Copy email address</button><span class="note" id="copyNote" role="status"></span></div>
           <p class="lead" style="margin-bottom:26px">Tap a button below and your email app opens with the message started. If nothing opens, copy the address and write to us from any email account.</p>
           <div class="how how-2" style="margin-top:0">
-            <a class="card" data-glow data-hover href="mailto:info@believerschoiceministries.org?subject=Join%20us%20on%20Zoom&amp;body=Hello%20Believers%20Choice%20Ministries%2C%5Cn%5CnI%20would%20like%20the%20link%20to%20join%20your%20Zoom%20service.%5Cn%5CnName%3A%5CnPhone%20%28optional%29%3A%5Cn"><small>Most popular</small><h3 style="font-size:26px">Join us on Zoom</h3><p>Ask for the service link.</p></a>
+            <a class="card" data-glow data-hover href="https://zoom.us/j/95136215552" target="_blank" rel="noopener"><small>Sundays &middot; 10:00 AM ET</small><h3 style="font-size:26px">Join us on Zoom</h3><p>Go straight to the service.<span class="sr-only"> (opens in a new tab)</span></p></a>
             <a class="card" data-glow data-hover href="mailto:info@believerschoiceministries.org?subject=Prayer%20request&amp;body=Hello%20Believers%20Choice%20Ministries%2C%5Cn%5CnPlease%20pray%20for%3A%5Cn%5CnName%20%28optional%29%3A%5Cn"><small>Pray with us</small><h3 style="font-size:26px">Prayer request</h3><p>Share what we can pray about.</p></a>
             <a class="card" data-glow data-hover href="mailto:info@believerschoiceministries.org?subject=New%20members%20orientation&amp;body=Hello%20Believers%20Choice%20Ministries%2C%5Cn%5CnI%20would%20like%20to%20join%20new%20members%20orientation.%5Cn%5CnName%3A%5CnPhone%20%28optional%29%3A%5Cn"><small>Get started</small><h3 style="font-size:26px">New members orientation</h3><p>Begin the discipleship path.</p></a>
             <a class="card" data-glow data-hover href="mailto:info@believerschoiceministries.org?subject=Question%20or%20how%20I%20can%20serve&amp;body=Hello%20Believers%20Choice%20Ministries%2C%5Cn%5Cn"><small>Say hello</small><h3 style="font-size:26px">Questions or serving</h3><p>Ask a question or offer to help.</p></a>
@@ -640,9 +716,11 @@
         </div>
       </div>
       <aside class="rv">
-        <div class="card" style="padding:34px"><small>Where</small><h3 style="font-size:28px">Fayetteville, Georgia</h3><p>Believers Choice Ministries, Inc.</p>
+        <div class="card" style="padding:34px"><small>New church home &middot; January 2027</small><h3 style="font-size:26px">5069 Highpoint Rd<br>Union City, GA 30291</h3><p><a href="https://www.google.com/maps/search/?api=1&amp;query=5069%20Highpoint%20Rd%2C%20Union%20City%2C%20GA%2030291" target="_blank" rel="noopener" style="color:var(--gold-hi)">Get directions<span class="sr-only"> (opens in a new tab)</span></a></p>
           <hr style="border:0;border-top:1px solid var(--line);margin:24px 0">
-          <small>Worship with us</small><h3 style="font-size:28px">Online via Zoom</h3><p>Until we have a home location.</p>
+          <small>Worship with us</small><h3 style="font-size:28px">Sundays, 10:00 AM ET</h3><p>Live on <a href="https://zoom.us/j/95136215552" target="_blank" rel="noopener" style="color:var(--gold-hi)">Zoom<span class="sr-only"> (opens in a new tab)</span></a> and <a href="https://www.youtube.com/@BelieversCM" target="_blank" rel="noopener" style="color:var(--gold-hi)">YouTube<span class="sr-only"> (opens in a new tab)</span></a></p>
+          <hr style="border:0;border-top:1px solid var(--line);margin:24px 0">
+          <small>Follow us</small><p><a href="https://www.youtube.com/@BelieversCM" target="_blank" rel="noopener" style="color:var(--gold-hi)">YouTube @BelieversCM<span class="sr-only"> (opens in a new tab)</span></a><br><a href="https://www.facebook.com/search/top?q=Believers%20Choice%20Ministries" target="_blank" rel="noopener" style="color:var(--gold-hi)">Believers Choice Ministries on Facebook<span class="sr-only"> (opens in a new tab)</span></a></p>
           <hr style="border:0;border-top:1px solid var(--line);margin:24px 0">
           <small>Email</small><h3 class="mail-aside" style="user-select:all">info@<wbr>believerschoiceministries.org</h3></div>
       </aside>
@@ -655,10 +733,10 @@
 <footer class="foot">
   <div class="wrap">
     <div class="foot-grid">
-      <div><img class="lg" src="img/logo-full.png" alt="Believers Choice Ministries: People, Purpose, Kingdom Impact" style="filter:drop-shadow(0 0 20px rgba(217,172,69,.25))"><p>A ministry for people who choose Christ, and choose to grow. Fayetteville, Georgia.</p><p style="margin-top:10px;user-select:all">info@believerschoiceministries.org</p></div>
+      <div><img class="lg" src="img/logo-full.png" alt="Believers Choice Ministries: People, Purpose, Kingdom Impact" style="filter:drop-shadow(0 0 20px rgba(217,172,69,.25))"><p>A ministry for people who choose Christ, and choose to grow. Fayetteville, Georgia.</p><p style="margin-top:10px;user-select:all">info@believerschoiceministries.org</p><p style="margin-top:6px">New home: 5069 Highpoint Rd, Union City, GA 30291</p></div>
       <div><h4>About</h4><a href="#story">Our Story</a><a href="#pastor">Pastor Derek Griffin</a><a href="#first-lady">First Lady Lisa Griffin</a><a href="#community">Community</a></div>
-      <div><h4>Grow</h4><a href="#ministries">Ministries</a><a href="#discipleship">Discipleship</a><a href="#watch">Watch</a><a href="#events">Events</a></div>
-      <div><h4>Join</h4><a href="#connect">Join us</a><a href="#give">Give</a><a href="#connect">Prayer request</a></div>
+      <div><h4>Grow</h4><a href="#ministries">Ministries</a><a href="#discipleship">Discipleship</a><a href="#watch">Watch live</a><a href="#events">Events</a></div>
+      <div><h4>Join</h4><a href="#watch">Watch live</a><a href="#news">News</a><a href="#give">Give</a><a href="#connect">Prayer request</a><a href="https://www.youtube.com/@BelieversCM" target="_blank" rel="noopener">YouTube<span class="sr-only"> (opens in a new tab)</span></a><a href="https://www.facebook.com/search/top?q=Believers%20Choice%20Ministries" target="_blank" rel="noopener">Facebook<span class="sr-only"> (opens in a new tab)</span></a></div>
     </div>
     <div class="legal"><span>&copy; 2026 Believers Choice Ministries, Inc. All rights reserved.</span><span>People &nbsp;|&nbsp; Purpose &nbsp;|&nbsp; Kingdom Impact</span></div>
   </div>

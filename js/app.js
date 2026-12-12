@@ -25,10 +25,28 @@
     ['Behold, I am doing a new thing; now it springs forth.', 'Isaiah 43:19 ESV'],
     ['For I know the thoughts that I think toward you, saith the LORD.', 'Jeremiah 29:11']
   ];
-  var PAGES = ['home', 'story', 'pastor', 'first-lady', 'ministries', 'discipleship', 'watch', 'events', 'community', 'give', 'connect'];
+  var PAGES = ['home', 'story', 'pastor', 'first-lady', 'ministries', 'discipleship', 'watch', 'events', 'community', 'give', 'connect', 'news'];
   /* Paste the church's online giving link between the quotes to switch the Give button on. */
   var GIVE_URL = '';
-  var TARGET = Date.UTC(2026, 10, 1, 16, 0, 0); /* Nov 1, 2026 11:00 AM EST (UTC-5) */
+  /* Sunday worship: 10:00 AM Eastern. Add dates (YYYY-MM-DD) with no service to SKIP. */
+  var SKIP = ['2026-12-27', '2027-01-03'];
+  var HOLIDAY_NOTICE_UNTIL = Date.UTC(2027, 0, 10, 17, 0, 0); /* hide the holiday banner after Jan 10 service */
+  var SERVICE_MIN = 120; /* treat the service as live for 2 hours */
+  function etHour(ms) { return +new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' }).format(ms); }
+  function serviceStart(y, m, d) { var t = Date.UTC(y, m, d, 15); return etHour(t) === 10 ? t : Date.UTC(y, m, d, 14); }
+  function nextService(now) {
+    var base = new Date(now - SERVICE_MIN * 60000);
+    for (var i = 0; i < 70; i++) {
+      var dt = new Date(Date.UTC(base.getUTCFullYear(), base.getUTCMonth(), base.getUTCDate() + i));
+      if (dt.getUTCDay() !== 0) continue;
+      var key = dt.toISOString().slice(0, 10);
+      if (SKIP.indexOf(key) > -1) continue;
+      var st = serviceStart(dt.getUTCFullYear(), dt.getUTCMonth(), dt.getUTCDate());
+      if (st + SERVICE_MIN * 60000 > now) return st;
+    }
+    return null;
+  }
+  function fmtDay(ms) { return new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', weekday: 'long', month: 'long', day: 'numeric' }).format(ms); }
 
   /* ---------- build content ---------- */
   var mq = $('[data-marquee]');
@@ -43,7 +61,7 @@
     }).join('');
   }
   $$('[data-cta]').forEach(function (el) {
-    el.outerHTML = '<section class="sec cta"><div class="wrap"><div class="eyebrow rv">Online via Zoom &middot; All are welcome</div><h2 class="rv d1">Come, worship <span class="ital gold-text">with us.</span></h2><div class="row rv d2"><a class="btn gold" href="#connect" data-magnet>Join us <span class="arr"></span></a><a class="btn line" href="#events" data-magnet>Service details</a></div></div></section>';
+    el.outerHTML = '<section class="sec cta"><div class="wrap"><div class="eyebrow rv">Sundays 10:00 AM ET &middot; Zoom &amp; YouTube &middot; All are welcome</div><h2 class="rv d1">Come, worship <span class="ital gold-text">with us.</span></h2><div class="row rv d2"><a class="btn gold" href="#watch" data-magnet>Worship live <span class="arr"></span></a><a class="btn line" href="#events" data-magnet>Service details</a></div></div></section>';
   });
 
   /* statement word splitter */
@@ -79,11 +97,23 @@
   /* ---------- routing ---------- */
   var current = null, io = null;
   function route() {
-    var h = (location.hash || '#home').replace('#', '');
-    if (PAGES.indexOf(h) < 0) h = 'home';
+    var h = (location.hash || '#home').replace('#', ''), anchor = null;
+    if (h === 'live') h = 'watch';
+    if (PAGES.indexOf(h) < 0) {
+      var el = document.getElementById(h), pg = el && el.closest('.page');
+      if (pg) { anchor = el; h = pg.getAttribute('data-page'); } else h = 'home';
+    }
     $$('.page').forEach(function (p) { p.classList.toggle('show', p.getAttribute('data-page') === h); });
     $$('[data-nav]').forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-nav') === h); });
-    if (current !== h) { window.scrollTo(0, 0); }
+    if (anchor) {
+      setTimeout(function () {
+        var y = anchor.getBoundingClientRect().top + scrollY - 110;
+        if (window.__lenis) window.__lenis.scrollTo(y, { immediate: true }); else window.scrollTo(0, y);
+        anchor.focus({ preventScroll: true });
+      }, 60);
+    } else if (current !== h) { window.scrollTo(0, 0); }
+    if (h === 'watch') $$('iframe[data-src]').forEach(function (f) { if (!f.src) f.src = f.getAttribute('data-src'); });
+    var pgEl = $('.page.show h1'); if (pgEl) document.title = (h === 'home' ? '' : pgEl.textContent.trim() + ' | ') + 'Believers Choice Ministries';
     current = h;
     closeMenu();
     observeReveals();
@@ -119,12 +149,32 @@
     var n = $('[data-give-note]'); if (n) n.textContent = 'You will be taken to our secure giving page.';
   });
 
+  /* ---------- copy buttons ---------- */
+  $$('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var v = b.getAttribute('data-copy'), note = b.parentNode.querySelector('[data-copy-note]');
+      function done(ok) { if (note) { note.textContent = ok ? (b.getAttribute('data-copy-label') || 'Text') + ' copied.' : 'Copy failed. Select the text and copy it.'; setTimeout(function () { note.textContent = ''; }, 4000); } }
+      if (navigator.clipboard) navigator.clipboard.writeText(v).then(function () { done(true); }, function () { done(false); });
+      else done(false);
+    });
+  });
+
   /* ---------- countdown ---------- */
   function pad(n) { return n < 10 ? '0' + n : '' + n; }
   function tick() {
-    var left = TARGET - Date.now();
+    var now = Date.now(), nx = nextService(now), left = nx == null ? 1 : nx - now;
+    var live = nx != null && left <= 0;
+    var lbl = $('[data-next-label]');
+    if (lbl && nx) lbl.textContent = live ? 'We are live now' : 'Next service \u00b7 ' + fmtDay(nx) + ' \u00b7 10:00 AM ET';
+    $$('[data-live-status]').forEach(function (el) {
+      el.classList.toggle('on', live);
+      var t = $('[data-live-text]', el); if (!t || !nx) return;
+      var msg = live ? 'Live now. Join on Zoom or watch on YouTube.' : 'Next service: ' + fmtDay(nx) + ' at 10:00 AM ET';
+      if (t.textContent !== msg) t.textContent = msg;
+    });
+    if (now > HOLIDAY_NOTICE_UNTIL) $$('[data-holiday]').forEach(function (e) { e.hidden = true; });
     $$('[data-countdown]').forEach(function (c) {
-      if (left <= 0) { c.innerHTML = '<div style="padding:18px 28px"><b style="font-size:26px">Online via Zoom</b><span>Join us</span></div>'; return; }
+      if (left <= 0) { c.innerHTML = '<div style="padding:18px 28px"><b style="font-size:26px">Live now</b><span>Worship with us</span></div>'; return; }
       var s = Math.floor(left / 1000);
       var d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;
       c.querySelector('[data-d]').textContent = d;

@@ -761,12 +761,38 @@
 </main>
 
 <footer class="foot">
+  <section class="signup" id="stay-in-touch" aria-labelledby="signup-h">
+    <div class="wrap signup-grid">
+      <div>
+        <div class="eyebrow">Stay in touch</div>
+        <h2 class="h3" id="signup-h" style="margin-top:14px">Get BCM news and notices by email.</h2>
+        <p class="signup-sub">Service updates, events, and announcements from Believers Choice Ministries. We never share your email, and you can ask to be removed at any time.</p>
+      </div>
+      <form class="signup-form" data-signup novalidate>
+        <label for="su-email" class="su-label">Email address <span aria-hidden="true">*</span></label>
+        <div class="su-row">
+          <input id="su-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-required="true" aria-describedby="su-status" placeholder="you@example.com">
+          <button type="submit" class="btn gold">Sign me up</button>
+        </div>
+        <fieldset class="su-int">
+          <legend>I&rsquo;d like to hear about <span class="su-opt">(optional)</span></legend>
+          <label class="chk"><input type="checkbox" name="interests" value="Church news &amp; events" checked> <span>Church news &amp; events</span></label>
+          <label class="chk"><input type="checkbox" name="interests" value="Sunday service reminders" checked> <span>Sunday service reminders</span></label>
+          <label class="chk"><input type="checkbox" name="interests" value="Grand opening updates"> <span>Grand opening updates</span></label>
+          <label class="chk"><input type="checkbox" name="interests" value="Volunteering &amp; serving"> <span>Volunteering &amp; serving</span></label>
+          <label class="chk"><input type="checkbox" name="interests" value="Prayer ministry"> <span>Prayer ministry</span></label>
+        </fieldset>
+        <div class="su-hp" aria-hidden="true"><label for="su-web">Leave this empty</label><input id="su-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <p class="su-status" id="su-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
   <div class="wrap">
     <div class="foot-grid">
       <div><img class="lg" src="img/logo-full.png" alt="Believers Choice Ministries: People, Purpose, Kingdom Impact" style="filter:drop-shadow(0 0 20px rgba(217,172,69,.25))"><p>A ministry for people who choose Christ, and choose to grow. Union City, Georgia.</p><p style="margin-top:10px;user-select:all">info@believerschoiceministries.org</p><p style="margin-top:6px">New home: 5069 Highpoint Rd, Union City, GA 30291</p></div>
       <div><h4>About</h4><a href="#story">Our Story</a><a href="#pastor">Pastor Derek Griffin</a><a href="#first-lady">First Lady Lisa Griffin</a><a href="#community">Community</a></div>
       <div><h4>Grow</h4><a href="#ministries">Ministries</a><a href="#discipleship">Discipleship</a><a href="#watch">Watch live</a><a href="#events">Events</a></div>
-      <div><h4>Join</h4><a href="#watch">Watch live</a><a href="#news">News</a><a href="#give">Give</a><a href="#connect">Prayer request</a><a href="https://www.youtube.com/@BelieversCM" target="_blank" rel="noopener">YouTube<span class="sr-only"> (opens in a new tab)</span></a><a href="https://www.facebook.com/search/top?q=Believers%20Choice%20Ministries" target="_blank" rel="noopener">Facebook<span class="sr-only"> (opens in a new tab)</span></a></div>
+      <div><h4>Join</h4><a href="#watch">Watch live</a><a href="#news">News</a><a href="#give">Give</a><a href="#connect">Prayer request</a><a href="#stay-in-touch">Get email updates</a><a href="https://www.youtube.com/@BelieversCM" target="_blank" rel="noopener">YouTube<span class="sr-only"> (opens in a new tab)</span></a><a href="https://www.facebook.com/search/top?q=Believers%20Choice%20Ministries" target="_blank" rel="noopener">Facebook<span class="sr-only"> (opens in a new tab)</span></a></div>
     </div>
     <div class="legal"><span>&copy; 2026 Believers Choice Ministries, Inc. All rights reserved.</span><span>People &nbsp;|&nbsp; Purpose &nbsp;|&nbsp; Kingdom Impact</span></div>
   </div>

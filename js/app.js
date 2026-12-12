@@ -149,6 +149,32 @@
     var n = $('[data-give-note]'); if (n) n.textContent = 'You will be taken to our secure giving page.';
   });
 
+
+  /* ---------- email signup -> Google Sheet (tools/email-signup.gs) ---------- */
+  var SIGNUP_URL = '';
+  (function () {
+    var f = $('[data-signup]'); if (!f) return;
+    var sec = document.getElementById('stay-in-touch');
+    if (!SIGNUP_URL) { if (sec) sec.hidden = true; return; }
+    var st = $('#su-status'), em = $('#su-email'), btn = $('button[type=submit]', f), busy = false;
+    function say(t, bad) { st.textContent = t; st.classList.toggle('err', !!bad); }
+    f.addEventListener('submit', function (ev) {
+      ev.preventDefault(); if (busy) return;
+      var v = (em.value || '').trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) { em.setAttribute('aria-invalid', 'true'); say('Please enter a valid email address, like name@example.com.', true); em.focus(); return; }
+      em.removeAttribute('aria-invalid');
+      var ints = $$('input[name=interests]:checked', f).map(function (c) { return c.value; }).join('|');
+      var body = new URLSearchParams({ email: v, interests: ints, page: location.href.split('#')[0] + (location.hash || ''), website: f.website.value });
+      busy = true; btn.disabled = true; say('Signing you up\u2026');
+      fetch(SIGNUP_URL, { method: 'POST', body: body }).then(function (r) { return r.json(); }).then(function (d) {
+        if (d && d.ok) { say('Thank you! You are on the BCM email list.'); f.reset(); }
+        else say('That email did not look right. Please check it and try again.', true);
+      }).catch(function () {
+        say('Sorry, we could not sign you up just now. Please try again, or email info@believerschoiceministries.org.', true);
+      }).then(function () { busy = false; btn.disabled = false; });
+    });
+  })();
+
   /* ---------- copy buttons ---------- */
   $$('[data-copy]').forEach(function (b) {
     b.addEventListener('click', function () {

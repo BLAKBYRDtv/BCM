@@ -164,7 +164,8 @@
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) { em.setAttribute('aria-invalid', 'true'); say('Please enter a valid email address, like name@example.com.', true); em.focus(); return; }
       em.removeAttribute('aria-invalid');
       var ints = $$('input[name=interests]:checked', f).map(function (c) { return c.value; }).join('|');
-      var body = new URLSearchParams({ email: v, interests: ints, page: location.href.split('#')[0] + (location.hash || ''), website: f.website.value });
+      var ph = (f.phone.value || '').replace(/[^0-9+]/g, ''); if (ph && ph.replace(/\D/g, '').length < 10) { say('Please enter a 10-digit phone number, or leave it blank.', true); f.phone.focus(); return; }
+      var body = new URLSearchParams({ email: v, interests: ints, phone: ph, sms_ok: (f.sms_ok.checked && ph) ? 'yes' : 'no', page: location.href.split('#')[0] + (location.hash || ''), website: f.website.value });
       busy = true; btn.disabled = true; say('Signing you up\u2026');
       fetch(SIGNUP_URL, { method: 'POST', body: body }).then(function (r) { return r.json(); }).then(function (d) {
         if (d && d.ok) { say('Thank you! You are on the BCM email list.'); f.reset(); }

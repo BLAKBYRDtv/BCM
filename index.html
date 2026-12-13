@@ -774,8 +774,12 @@
           <input id="su-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-required="true" aria-describedby="su-status" placeholder="you@example.com">
           <button type="submit" class="btn gold">Sign me up</button>
         </div>
+        <label for="su-phone" class="su-label" style="margin-top:20px">Mobile number <span class="su-opt">(optional, for text reminders)</span></label>
+        <div class="su-row"><input id="su-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(404) 555-0123"></div>
+        <label class="chk" style="margin-top:12px"><input type="checkbox" name="sms_ok" value="yes"> <span>Yes, text me the daily prayer and church updates. Message and data rates may apply. Reply STOP to opt out.</span></label>
         <fieldset class="su-int">
           <legend>I&rsquo;d like to hear about <span class="su-opt">(optional)</span></legend>
+          <label class="chk"><input type="checkbox" name="interests" value="Daily prayer" checked> <span>Daily prayer</span></label>
           <label class="chk"><input type="checkbox" name="interests" value="Church news &amp; events" checked> <span>Church news &amp; events</span></label>
           <label class="chk"><input type="checkbox" name="interests" value="Sunday service reminders" checked> <span>Sunday service reminders</span></label>
           <label class="chk"><input type="checkbox" name="interests" value="Grand opening updates"> <span>Grand opening updates</span></label>

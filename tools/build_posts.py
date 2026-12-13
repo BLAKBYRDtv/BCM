@@ -1,5 +1,5 @@
 import os, html
-import pathlib; ROOT=str(pathlib.Path(__file__).resolve().parents[1]); BASE='https://blakbyrdtv.github.io/BCM'
+import pathlib; ROOT=str(pathlib.Path(__file__).resolve().parents[1]); BASE='https://believerscm.org'
 NT='<span class="sr-only"> (opens in a new tab)</span>'
 MAP='https://www.google.com/maps/search/?api=1&amp;query=5069%20Highpoint%20Rd%2C%20Union%20City%2C%20GA%2030291'
 CAL='https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=BCM%20Grand%20Opening%20%26%20Church%20Fellowship&amp;dates=20270123T170000Z/20270123T200000Z&amp;location=5069%20Highpoint%20Rd%2C%20Union%20City%2C%20GA%2030291&amp;details=Food%2C%20fun%2C%20fellowship%20and%20a%20few%20surprises.%20Questions%3A%20First%20Lady%20Lisa%2C%20404-710-4484.'

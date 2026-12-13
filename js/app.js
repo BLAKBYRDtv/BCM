@@ -176,6 +176,17 @@
     });
   })();
 
+  /* ---------- share the whole site ---------- */
+  $$('[data-site-share]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var url = 'https://believerscm.org/', note = b.parentNode.querySelector('.share-note');
+      function say(t) { if (note) { note.textContent = t; setTimeout(function () { note.textContent = ''; }, 5000); } }
+      if (navigator.share) { navigator.share({ title: 'Believers Choice Ministries', text: 'Worship with Believers Choice Ministries, Sundays at 10:00 AM ET.', url: url }).catch(function () {}); return; }
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { say('Link copied: believerscm.org. Paste it in a text, email, or post.'); }, function () { say('Share this link: believerscm.org'); });
+      else say('Share this link: believerscm.org');
+    });
+  });
+
   /* ---------- copy buttons ---------- */
   $$('[data-copy]').forEach(function (b) {
     b.addEventListener('click', function () {
@@ -281,7 +292,7 @@
   function size() { W = innerWidth; H = innerHeight; cv.width = W * DPR; cv.height = H * DPR; ctx.setTransform(DPR, 0, 0, DPR, 0, 0); }
   size(); addEventListener('resize', function () { size(); seed(); });
   function seed() {
-    embers = []; var n = Math.round(Math.min(90, W * H / 18000));
+    embers = []; var n = Math.round(Math.min(22, W * H / 70000));
     for (var i = 0; i < n; i++) embers.push(mkEmber(true));
   }
   function mkEmber(rand) {
@@ -293,7 +304,7 @@
   }
   function burst(x, y) {
     if (reduce) return;
-    for (var i = 0; i < 26; i++) {
+    for (var i = 0; i < 12; i++) {
       var a = Math.random() * 6.28, sp = 1.5 + Math.random() * 4.5;
       sparks.push({ x: x, y: y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp, life: 1, d: .018 + Math.random() * .02, r: 1 + Math.random() * 2, c: i % 5 === 0, rot: Math.random() * 3 });
     }
@@ -301,8 +312,8 @@
   var lastSpawn = 0;
   document.addEventListener('pointermove', function (e) {
     if (reduce || e.pointerType === 'touch') return;
-    var now = performance.now(); if (now - lastSpawn < 28) return; lastSpawn = now;
-    var c = Math.random() < .22;
+    var now = performance.now(); if (now - lastSpawn < 110) return; lastSpawn = now;
+    var c = Math.random() < .12;
     sparks.push({ x: e.clientX + (Math.random() - .5) * 8, y: e.clientY + (Math.random() - .5) * 8, vx: (Math.random() - .5) * .8, vy: .2 + Math.random() * .8, life: 1, d: .022 + Math.random() * .02, r: c ? 5 + Math.random() * 3 : .8 + Math.random() * 1.6, c: c, rot: (Math.random() - .5) });
   }, { passive: true });
   seed();

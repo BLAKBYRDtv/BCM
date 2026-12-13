@@ -179,11 +179,11 @@
   /* ---------- share the whole site ---------- */
   $$('[data-site-share]').forEach(function (b) {
     b.addEventListener('click', function () {
-      var url = 'https://believerscm.org/', note = b.parentNode.querySelector('.share-note');
+      var url = b.getAttribute('data-share-url') || 'https://believerscm.org/', lbl = b.getAttribute('data-share-label') || 'believerscm.org', note = b.parentNode.querySelector('.share-note');
       function say(t) { if (note) { note.textContent = t; setTimeout(function () { note.textContent = ''; }, 5000); } }
-      if (navigator.share) { navigator.share({ title: 'Believers Choice Ministries', text: 'Worship with Believers Choice Ministries, Sundays at 10:00 AM ET.', url: url }).catch(function () {}); return; }
-      if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { say('Link copied: believerscm.org. Paste it in a text, email, or post.'); }, function () { say('Share this link: believerscm.org'); });
-      else say('Share this link: believerscm.org');
+      if (navigator.share) { navigator.share({ title: b.getAttribute('data-share-title') || 'Believers Choice Ministries', text: b.getAttribute('data-share-text') || 'Worship with Believers Choice Ministries, Sundays at 10:00 AM ET.', url: url }).catch(function () {}); return; }
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { say('Link copied: ' + lbl + '. Paste it in a text, email, or post.'); }, function () { say('Share this link: ' + lbl); });
+      else say('Share this link: ' + lbl);
     });
   });
 

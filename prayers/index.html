@@ -21,6 +21,15 @@ main{max-width:1040px}
 .pr blockquote p{margin:0;font-style:italic}
 .pr cite{display:block;margin-top:6px;font-style:normal;font-size:14px;letter-spacing:.08em;color:var(--gold,#d9ac45)}
 .prayer{line-height:1.7}
+.rv-box{margin:18px 0 0;padding:14px 16px;border:1px solid rgba(217,172,69,.45);border-radius:12px}
+.rv-box legend{padding:0 6px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold,#d9ac45)}
+.rv-box .opt{display:inline-flex;align-items:center;gap:8px;margin:4px 18px 4px 0;font-size:17px;cursor:pointer}
+.rv-box input[type=radio]{width:20px;height:20px;accent-color:#d9ac45}
+.rv-box .chg{display:block;margin-top:10px;font-size:15px}
+.rv-box textarea{width:100%;margin-top:6px;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06);color:#fff;font:inherit;font-size:16px}
+.rv-box.done-ok{border-color:#7fc98f}.rv-box.done-change{border-color:#f0b35a}
+.rvbar{position:sticky;bottom:0;z-index:5;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin:40px -12px 0;padding:14px 16px;background:rgba(5,11,31,.96);border-top:1px solid rgba(217,172,69,.5);border-radius:12px 12px 0 0}
+.rvbar p{margin:0}
 @media (max-width:760px){.pr{grid-template-columns:1fr}}
 </style>
 </head>
@@ -31,354 +40,678 @@ main{max-width:1040px}
 <p class="meta">Draft for Pastor Griffin&rsquo;s review</p>
 <h1>Daily <em>Prayers</em></h1>
 <p class="lead">49 daily prayers, December 14, 2026 through January 31, 2027. Each has a shareable card, a KJV verse, and the full prayer.</p>
-<div class="note"><p style="margin:0">Please review each prayer and let us know any changes to a title, verse, or prayer. Once approved, each day gets its own page and link, and the prayer can go out by email and text to everyone who signs up. <a href="../img/BCM-Daily-Prayer-Cards.zip" download>Download all 49 cards (zip, 13 MB)</a>.</p></div>
+<div class="note"><p style="margin:0">Under each prayer, tap <b>Approve</b> or <b>Needs a change</b> and type what to change. Your choices are saved on this device, so you can stop and come back. When you finish, tap <b>Send my review</b> at the bottom. Once approved, each day gets its own page and link, and the prayer can go out by email and text to everyone who signs up. <a href="../img/BCM-Daily-Prayer-Cards.zip" download>Download all 49 cards (zip, 13 MB)</a>.</p></div>
 <ol class="list">
 <li class="pr" id="d2026-12-14">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-14.jpg" alt="Daily prayer card for Monday, December 14, 2026: Peace in the Rush. Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid. John 14:27, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-14">Monday, December 14, 2026</time></p><h2>Peace in the Rush</h2>
   <blockquote><p>&ldquo;Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.&rdquo;</p><cite>John 14:27 (KJV)</cite></blockquote>
   <p class="prayer">Prince of Peace, this season moves fast. Lists grow long and budgets stretch thin. Slow us down today. Quiet the noise in our minds and settle our troubled hearts. Give us Your peace, the kind the world cannot give or take away. Help us to breathe, to trust, and to remember that You hold this season and us. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-14.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-14.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-14"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-14" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-14" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-14">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-14" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2026-12-15">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-15.jpg" alt="Daily prayer card for Tuesday, December 15, 2026: Strength for Today. Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness. Isaiah 41:10, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-15">Tuesday, December 15, 2026</time></p><h2>Strength for Today</h2>
   <blockquote><p>&ldquo;Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness.&rdquo;</p><cite>Isaiah 41:10 (KJV)</cite></blockquote>
   <p class="prayer">Father, some of us woke up tired and carrying more than we can say. Thank You for the promise that we do not carry it alone. Strengthen the weary, help the worried, and uphold the one who feels like falling. Hold us with Your right hand today. We trust You with what we cannot fix. In Jesus&#x27; name, Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-15.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-15.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-15"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-15" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-15" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-15">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-15" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2026-12-16">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-16.jpg" alt="Daily prayer card for Wednesday, December 16, 2026: New Every Morning. It is of the LORD&#x27;s mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness. Lamentations 3:22-23, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-16">Wednesday, December 16, 2026</time></p><h2>New Every Morning</h2>
   <blockquote><p>&ldquo;It is of the LORD&#x27;s mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.&rdquo;</p><cite>Lamentations 3:22-23 (KJV)</cite></blockquote>
   <p class="prayer">Faithful God, thank You for another morning and another chance. Whatever yesterday held, Your mercy met us again today. Forgive what needs forgiving, heal what needs healing, and help us extend that same mercy to others. Great is Your faithfulness, Lord, and we give You thanks for keeping us. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-16.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-16.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-16"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-16" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-16" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-16">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-16" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2026-12-17">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-17.jpg" alt="Daily prayer card for Thursday, December 17, 2026: Rest for the Weary. Come unto me, all ye that labour and are heavy laden, and I will give you rest. Matthew 11:28, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-17">Thursday, December 17, 2026</time></p><h2>Rest for the Weary</h2>
   <blockquote><p>&ldquo;Come unto me, all ye that labour and are heavy laden, and I will give you rest.&rdquo;</p><cite>Matthew 11:28 (KJV)</cite></blockquote>
   <p class="prayer">Jesus, You invite the tired to come to You, and today we come. We bring the overtime, the bills, the worries about family, and the quiet aches no one sees. Trade our heaviness for Your rest. Teach us to lay down what was never ours to carry. Refresh our bodies, minds, and spirits. In Your name, Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-17.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-17.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-17"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-17" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-17" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-17">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-17" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2026-12-18">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-18.jpg" alt="Daily prayer card for Friday, December 18, 2026: Trust and Direction. Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths. Proverbs 3:5-6, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-18">Friday, December 18, 2026</time></p><h2>Trust and Direction</h2>
   <blockquote><p>&ldquo;Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths.&rdquo;</p><cite>Proverbs 3:5-6 (KJV)</cite></blockquote>
   <p class="prayer">Lord, we do not always understand the road we are on, but we trust the One who walks it with us. Direct our steps as this year comes to a close. Guide our decisions, our words, and our spending. Where we are unsure, give us wisdom. Where we are afraid, give us faith. We acknowledge You in all our ways. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-18.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-18.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-18"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-18" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-18" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-18">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-18" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2026-12-19">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-19.jpg" alt="Daily prayer card for Saturday, December 19, 2026: For Those Who Serve. And let us not be weary in well doing: for in due season we shall reap, if we faint not. Galatians 6:9, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-19">Saturday, December 19, 2026</time></p><p class="occ">Leadership Team Christmas Fellowship</p><h2>For Those Who Serve</h2>
   <blockquote><p>&ldquo;And let us not be weary in well doing: for in due season we shall reap, if we faint not.&rdquo;</p><cite>Galatians 6:9 (KJV)</cite></blockquote>
   <p class="prayer">Lord, tonight we thank You for the leaders of Believers Choice Ministries, for every board member, deacon, and servant who has given time, talent, and prayer this year. Refresh them as they gather in fellowship. Bless our December honorees with joy and long life. Do not let anyone grow weary in doing good; a harvest is coming. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-19.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-19.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-19"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-19" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-19" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-19">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-19" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2026-12-20">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-20.jpg" alt="Daily prayer card for Sunday, December 20, 2026: Love Came Down. For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life. John 3:16, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-20">Sunday, December 20, 2026</time></p><p class="occ">Fourth Sunday of Advent (Love)</p><h2>Love Came Down</h2>
   <blockquote><p>&ldquo;For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.&rdquo;</p><cite>John 3:16 (KJV)</cite></blockquote>
   <p class="prayer">Loving Father, on this Sunday of love we remember that Christmas began with Your heart for us. You gave Your best so we could have life. Let that love be real in how we treat our families, our neighbors, and even the people who are hard to love. Make us carriers of Your love this week. In Jesus&#x27; name, Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-20.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-20.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-20"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-20" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-20" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-20">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-20" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2026-12-21">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-21.jpg" alt="Daily prayer card for Monday, December 21, 2026: Light in the Long Night. And the light shineth in darkness; and the darkness comprehended it not. John 1:5, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-21">Monday, December 21, 2026</time></p><p class="occ">The Longest Night</p><h2>Light in the Long Night</h2>
   <blockquote><p>&ldquo;And the light shineth in darkness; and the darkness comprehended it not.&rdquo;</p><cite>John 1:5 (KJV)</cite></blockquote>
   <p class="prayer">Lord, tonight is the longest night of the year, and for some of us the season feels long too. We remember loved ones who are not at the table this Christmas. We hold their names before You with love. Comfort every grieving heart, and remind us that Your light still shines and the darkness cannot overcome it. You are with us, and so is Your church. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-21.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-21.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-21"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-21" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-21" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-21">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-21" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2026-12-22">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-22.jpg" alt="Daily prayer card for Tuesday, December 22, 2026: Near to the Brokenhearted. The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit. Psalm 34:18, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-22">Tuesday, December 22, 2026</time></p><h2>Near to the Brokenhearted</h2>
   <blockquote><p>&ldquo;The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.&rdquo;</p><cite>Psalm 34:18 (KJV)</cite></blockquote>
   <p class="prayer">God of all comfort, the holidays can bring both laughter and tears. Draw near to the brokenhearted today, to the widow, the parent, the child, and the friend who is missing someone. Hold them close. Give them good memories to smile about and people to lean on. Let them know they are not forgotten by You or by us. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-22.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-22.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-22"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-22" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-22" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-22">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-22" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2026-12-23">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-23.jpg" alt="Daily prayer card for Wednesday, December 23, 2026: The Gift of Family. Behold, how good and how pleasant it is for brethren to dwell together in unity! Psalm 133:1, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-23">Wednesday, December 23, 2026</time></p><h2>The Gift of Family</h2>
   <blockquote><p>&ldquo;Behold, how good and how pleasant it is for brethren to dwell together in unity!&rdquo;</p><cite>Psalm 133:1 (KJV)</cite></blockquote>
   <p class="prayer">Lord, as families travel and gather, bless every home with unity. Heal old wounds, soften hard words, and give us patience with one another. Keep travelers safe on the road. Where there is an empty chair, fill the room with Your presence and the warmth of good memories. Make our gatherings a picture of Your love. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-23.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-23.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-23"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-23" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-23" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-23">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-23" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2026-12-24">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-24.jpg" alt="Daily prayer card for Thursday, December 24, 2026: God With Us. Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us. Matthew 1:23, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-24">Thursday, December 24, 2026</time></p><p class="occ">Christmas Eve</p><h2>God With Us</h2>
   <blockquote><p>&ldquo;Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.&rdquo;</p><cite>Matthew 1:23 (KJV)</cite></blockquote>
   <p class="prayer">Emmanuel, God with us, on this holy night we stop and wonder. You did not stay far away; You came close, born in a humble place to bring heaven near. Be near to every family tonight, to the joyful and to the lonely alike. Let the quiet of this night remind us that You are with us always. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-24.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-24.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-24"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-24" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-24" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-24">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-24" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2026-12-25">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-25.jpg" alt="Daily prayer card for Friday, December 25, 2026: Good Tidings of Great Joy. Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord. Luke 2:10-11, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-25">Friday, December 25, 2026</time></p><p class="occ">Christmas Day</p><h2>Good Tidings of Great Joy</h2>
   <blockquote><p>&ldquo;Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord.&rdquo;</p><cite>Luke 2:10-11 (KJV)</cite></blockquote>
   <p class="prayer">Merry Christmas, BCM family! Lord Jesus, we celebrate Your birth with grateful hearts. Thank You for the greatest gift ever given. Let the joy the angels announced fill every home today, the full ones and the quiet ones. We are still here, still blessed, and still believing. Glory to God in the highest! Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-25.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-25.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-25"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-25" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-25" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-25">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-25" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2026-12-26">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-26.jpg" alt="Daily prayer card for Saturday, December 26, 2026: An Unspeakable Gift. Thanks be unto God for his unspeakable gift. 2 Corinthians 9:15, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-26">Saturday, December 26, 2026</time></p><p class="occ">Kwanzaa begins</p><h2>An Unspeakable Gift</h2>
   <blockquote><p>&ldquo;Thanks be unto God for his unspeakable gift.&rdquo;</p><cite>2 Corinthians 9:15 (KJV)</cite></blockquote>
   <p class="prayer">Father, the wrapping paper is gone, but Your gift remains. Thank You for Jesus, the gift that never wears out. As many families begin Kwanzaa today and honor family, community, and heritage, we give You thanks for the people and the history that shaped us. Help us carry the spirit of giving past Christmas into every day. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-26.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-26.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-26"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-26" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-26" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-26">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-26" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2026-12-27">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-27.jpg" alt="Daily prayer card for Sunday, December 27, 2026: Worship Where You Are. Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth. Psalm 46:10, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-27">Sunday, December 27, 2026</time></p><p class="occ">No service today (holiday break)</p><h2>Worship Where You Are</h2>
   <blockquote><p>&ldquo;Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth.&rdquo;</p><cite>Psalm 46:10 (KJV)</cite></blockquote>
   <p class="prayer">Lord, there is no service today, but there is still worship. Meet us in our living rooms and kitchens, on our drives and our walks. Help us to be still and know that You are God. Bless our pastor and First Lady with rest this week. We will gather again soon, and we thank You for keeping us. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-27.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-27.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-27"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-27" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-27" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-27">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-27" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2026-12-28">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-28.jpg" alt="Daily prayer card for Monday, December 28, 2026: He Heals. He healeth the broken in heart, and bindeth up their wounds. Psalm 147:3, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-28">Monday, December 28, 2026</time></p><h2>He Heals</h2>
   <blockquote><p>&ldquo;He healeth the broken in heart, and bindeth up their wounds.&rdquo;</p><cite>Psalm 147:3 (KJV)</cite></blockquote>
   <p class="prayer">Healer, we bring You the hurts we carried into this season: grief, disappointment, sickness, and strained relationships. Bind up our wounds gently. Heal what doctors cannot reach. Give strength to those caring for sick loved ones. We trust You to restore what is broken in Your perfect time. In Jesus&#x27; name, Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-28.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-28.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-28"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-28" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-28" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-28">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-28" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2026-12-29">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-29.jpg" alt="Daily prayer card for Tuesday, December 29, 2026: A Grateful Heart. Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name. Psalm 100:4, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-29">Tuesday, December 29, 2026</time></p><h2>A Grateful Heart</h2>
   <blockquote><p>&ldquo;Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name.&rdquo;</p><cite>Psalm 100:4 (KJV)</cite></blockquote>
   <p class="prayer">Lord, as this year winds down, we count our blessings. Thank You for every answered prayer and even the ones You answered with &#x27;wait.&#x27; Thank You for a new church home, for a growing church family, and for keeping us through every storm. We enter this day with thanksgiving and bless Your name. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-29.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-29.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-29"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-29" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-29" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-29">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-29" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2026-12-30">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-30.jpg" alt="Daily prayer card for Wednesday, December 30, 2026: Numbering Our Days. So teach us to number our days, that we may apply our hearts unto wisdom. Psalm 90:12, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-30">Wednesday, December 30, 2026</time></p><h2>Numbering Our Days</h2>
   <blockquote><p>&ldquo;So teach us to number our days, that we may apply our hearts unto wisdom.&rdquo;</p><cite>Psalm 90:12 (KJV)</cite></blockquote>
   <p class="prayer">Eternal God, every day is a gift. As we look back on this year, teach us wisdom. Show us what to carry forward and what to leave behind. Help us spend our time on what truly matters: faith, family, and loving our neighbors. Prepare our hearts for the new year You are giving us. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-30.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-30.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-30"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-30" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-30" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-30">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-30" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2026-12-31">
   <img src="../img/prayers/BCM-Daily-Prayer-2026-12-31.jpg" alt="Daily prayer card for Thursday, December 31, 2026: Watching and Praying. To every thing there is a season, and a time to every purpose under the heaven. Ecclesiastes 3:1, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2026-12-31">Thursday, December 31, 2026</time></p><p class="occ">New Year&#x27;s Eve / Watch Night</p><h2>Watching and Praying</h2>
   <blockquote><p>&ldquo;To every thing there is a season, and a time to every purpose under the heaven.&rdquo;</p><cite>Ecclesiastes 3:1 (KJV)</cite></blockquote>
   <p class="prayer">Lord, on this Watch Night we keep a tradition our ancestors held as they waited for freedom, watching and praying as one year closes and another begins. Thank You for bringing us through 2026. We celebrate still being here. Into Your hands we place 2027, trusting that every season is in Your care. We will watch with hope. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-31.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2026-12-31.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2026-12-31"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2026-12-31" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2026-12-31" value="change"> Needs a change</label>
+   <label class="chg" for="n2026-12-31">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2026-12-31" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-01">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-01.jpg" alt="Daily prayer card for Friday, January 1, 2027: A New Thing. Behold, I will do a new thing; now it shall spring forth; shall ye not know it? I will even make a way in the wilderness, and rivers in the desert. Isaiah 43:19, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-01">Friday, January 1, 2027</time></p><p class="occ">New Year&#x27;s Day / Emancipation Proclamation anniversary</p><h2>A New Thing</h2>
   <blockquote><p>&ldquo;Behold, I will do a new thing; now it shall spring forth; shall ye not know it? I will even make a way in the wilderness, and rivers in the desert.&rdquo;</p><cite>Isaiah 43:19 (KJV)</cite></blockquote>
   <p class="prayer">Happy New Year! Lord, on this first day of 2027, and on the anniversary of the Emancipation Proclamation, we praise You as the God who makes a way. You are doing a new thing in Believers Choice Ministries and in each of us. Let us perceive it, walk in it, and give You glory for it all year long. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-01.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-01.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-01"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-01" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-01" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-01">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-01" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-02">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-02.jpg" alt="Daily prayer card for Saturday, January 2, 2027: All Things New. Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new. 2 Corinthians 5:17, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-02">Saturday, January 2, 2027</time></p><h2>All Things New</h2>
   <blockquote><p>&ldquo;Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.&rdquo;</p><cite>2 Corinthians 5:17 (KJV)</cite></blockquote>
   <p class="prayer">Father, thank You for fresh starts. Where last year left scars, write a new story. Where habits held us back, give us strength to change. Where grief still lingers, let new hope grow beside it. We are new in Christ, and we step into this year with courage. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-02.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-02.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-02"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-02" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-02" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-02">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-02" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-03">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-03.jpg" alt="Daily prayer card for Sunday, January 3, 2027: Be Strong and Courageous. Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest. Joshua 1:9, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-03">Sunday, January 3, 2027</time></p><p class="occ">No service today (holiday break)</p><h2>Be Strong and Courageous</h2>
   <blockquote><p>&ldquo;Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.&rdquo;</p><cite>Joshua 1:9 (KJV)</cite></blockquote>
   <p class="prayer">Lord, as we rest one more Sunday before worship resumes, we ask for courage for the year ahead. Go before us into new jobs, new classes, new challenges, and our new church home. Wherever we go, You are already there. Make us strong and keep fear far from us. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-03.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-03.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-03"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-03" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-03" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-03">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-03" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-04">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-04.jpg" alt="Daily prayer card for Monday, January 4, 2027: Plans of Peace. For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end. Jeremiah 29:11, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-04">Monday, January 4, 2027</time></p><h2>Plans of Peace</h2>
   <blockquote><p>&ldquo;For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.&rdquo;</p><cite>Jeremiah 29:11 (KJV)</cite></blockquote>
   <p class="prayer">Lord, as work and school start again, remind us that Your thoughts toward us are good. Calm the Monday worries. Bless the students, the workers, the job seekers, and the retirees. Lead each of us toward the expected end You have prepared. We trust Your plans more than our own. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-04.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-04.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-04"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-04" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-04" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-04">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-04" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-05">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-05.jpg" alt="Daily prayer card for Tuesday, January 5, 2027: Wings Like Eagles. But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint. Isaiah 40:31, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-05">Tuesday, January 5, 2027</time></p><h2>Wings Like Eagles</h2>
   <blockquote><p>&ldquo;But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.&rdquo;</p><cite>Isaiah 40:31 (KJV)</cite></blockquote>
   <p class="prayer">Father, renew our strength. For those who feel they are running on empty, lift them up. For those waiting on an answer, give them patience and hope. Teach us to wait on You and not lose heart. Help us run and not grow weary as this new year begins. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-05.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-05.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-05"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-05" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-05" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-05">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-05" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-06">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-06.jpg" alt="Daily prayer card for Wednesday, January 6, 2027: Follow the Light. When they saw the star, they rejoiced with exceeding great joy. Matthew 2:10, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-06">Wednesday, January 6, 2027</time></p><p class="occ">Epiphany</p><h2>Follow the Light</h2>
   <blockquote><p>&ldquo;When they saw the star, they rejoiced with exceeding great joy.&rdquo;</p><cite>Matthew 2:10 (KJV)</cite></blockquote>
   <p class="prayer">Lord, on this day of Epiphany we remember the wise men who followed the star to find You. Give us that same hunger to seek You. Let our lives shine like that star, guiding others to Jesus. As we prepare to open our new church home, make it a light that leads many to You. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-06.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-06.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-06"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-06" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-06" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-06">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-06" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-07">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-07.jpg" alt="Daily prayer card for Thursday, January 7, 2027: Arise and Shine. Arise, shine; for thy light is come, and the glory of the LORD is risen upon thee. Isaiah 60:1, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-07">Thursday, January 7, 2027</time></p><h2>Arise and Shine</h2>
   <blockquote><p>&ldquo;Arise, shine; for thy light is come, and the glory of the LORD is risen upon thee.&rdquo;</p><cite>Isaiah 60:1 (KJV)</cite></blockquote>
   <p class="prayer">Lord, wake us up to the light You have placed in us. Let us arise from discouragement and shine with Your glory. Use our kindness, our generosity, and our faith to brighten someone&#x27;s day today. We are not hidden; we are called to shine. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-07.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-07.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-07"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-07" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-07" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-07">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-07" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-08">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-08.jpg" alt="Daily prayer card for Friday, January 8, 2027: Peace Beyond Understanding. Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus. Philippians 4:6-7, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-08">Friday, January 8, 2027</time></p><h2>Peace Beyond Understanding</h2>
   <blockquote><p>&ldquo;Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.&rdquo;</p><cite>Philippians 4:6-7 (KJV)</cite></blockquote>
   <p class="prayer">Father, we bring You our requests today with thanksgiving: health for the sick, work for the unemployed, comfort for the grieving, and wisdom for our leaders. Guard our hearts and minds with Your peace. Replace anxiety with prayer, and worry with worship. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-08.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-08.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-08"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-08" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-08" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-08">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-08" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-09">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-09.jpg" alt="Daily prayer card for Saturday, January 9, 2027: Ready to Gather. How amiable are thy tabernacles, O LORD of hosts! Psalm 84:1, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-09">Saturday, January 9, 2027</time></p><h2>Ready to Gather</h2>
   <blockquote><p>&ldquo;How amiable are thy tabernacles, O LORD of hosts!&rdquo;</p><cite>Psalm 84:1 (KJV)</cite></blockquote>
   <p class="prayer">Lord, tomorrow we gather again for worship, and our hearts are glad. Prepare Pastor Derek as he brings the Word. Prepare our hearts to receive it. Bless every device and connection, every Zoom square and YouTube viewer. Let tomorrow&#x27;s service be full of Your presence. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-09.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-09.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-09"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-09" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-09" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-09">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-09" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-10">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-10.jpg" alt="Daily prayer card for Sunday, January 10, 2027: This Is the Day. This is the day which the LORD hath made; we will rejoice and be glad in it. Psalm 118:24, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-10">Sunday, January 10, 2027</time></p><p class="occ">Worship resumes</p><h2>This Is the Day</h2>
   <blockquote><p>&ldquo;This is the day which the LORD hath made; we will rejoice and be glad in it.&rdquo;</p><cite>Psalm 118:24 (KJV)</cite></blockquote>
   <p class="prayer">Lord, we are back together and we rejoice! Thank You for keeping the BCM family through the holidays. As we worship today, refresh us, teach us, and unite us. Bless everyone joining from home, from work, and from far away. This is the day You made, and we are glad in it. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-10.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-10.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-10"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-10" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-10" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-10">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-10" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-11">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-11.jpg" alt="Daily prayer card for Monday, January 11, 2027: Not Forsaking the Assembly. And let us consider one another to provoke unto love and to good works. Hebrews 10:24, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-11">Monday, January 11, 2027</time></p><h2>Not Forsaking the Assembly</h2>
   <blockquote><p>&ldquo;And let us consider one another to provoke unto love and to good works.&rdquo;</p><cite>Hebrews 10:24 (KJV)</cite></blockquote>
   <p class="prayer">Lord, thank You for a church family that encourages one another. Show us someone to check on today: a call, a text, or a visit. Stir us to love and good works. Let no one in our church feel unseen. Make us a family that shows up for each other. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-11.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-11.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-11"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-11" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-11" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-11">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-11" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-12">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-12.jpg" alt="Daily prayer card for Tuesday, January 12, 2027: God Our Refuge. God is our refuge and strength, a very present help in trouble. Psalm 46:1, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-12">Tuesday, January 12, 2027</time></p><h2>God Our Refuge</h2>
   <blockquote><p>&ldquo;God is our refuge and strength, a very present help in trouble.&rdquo;</p><cite>Psalm 46:1 (KJV)</cite></blockquote>
   <p class="prayer">Lord, You are our refuge. For anyone facing trouble today, a diagnosis, a bill, a broken relationship, or a hard memory, be their very present help. Surround them with Your strength and Your people. Remind them they can run to You at any hour. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-12.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-12.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-12"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-12" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-12" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-12">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-12" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-13">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-13.jpg" alt="Daily prayer card for Wednesday, January 13, 2027: Hope That Overflows. Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost. Romans 15:13, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-13">Wednesday, January 13, 2027</time></p><h2>Hope That Overflows</h2>
   <blockquote><p>&ldquo;Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost.&rdquo;</p><cite>Romans 15:13 (KJV)</cite></blockquote>
   <p class="prayer">God of hope, fill us today. Where hope has run low, pour it in. Let joy and peace rise as we believe Your promises. Let our hope overflow to our neighbors in Union City and beyond. By the power of the Holy Spirit, make us people of hope. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-13.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-13.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-13"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-13" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-13" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-13">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-13" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-14">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-14.jpg" alt="Daily prayer card for Thursday, January 14, 2027: All Things Working Together. And we know that all things work together for good to them that love God, to them who are the called according to his purpose. Romans 8:28, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-14">Thursday, January 14, 2027</time></p><h2>All Things Working Together</h2>
   <blockquote><p>&ldquo;And we know that all things work together for good to them that love God, to them who are the called according to his purpose.&rdquo;</p><cite>Romans 8:28 (KJV)</cite></blockquote>
   <p class="prayer">Father, we may not see how it all fits yet, but we trust You are working everything together for good. The delays, the detours, and even the losses are not wasted in Your hands. Help us love You and walk in Your purpose today. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-14.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-14.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-14"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-14" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-14" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-14">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-14" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-15">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-15.jpg" alt="Daily prayer card for Friday, January 15, 2027: Let Justice Roll Down. But let judgment run down as waters, and righteousness as a mighty stream. Amos 5:24, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-15">Friday, January 15, 2027</time></p><p class="occ">Dr. Martin Luther King Jr.&#x27;s birthday</p><h2>Let Justice Roll Down</h2>
   <blockquote><p>&ldquo;But let judgment run down as waters, and righteousness as a mighty stream.&rdquo;</p><cite>Amos 5:24 (KJV)</cite></blockquote>
   <p class="prayer">Lord, today we remember the birth of Dr. Martin Luther King Jr., a son of Atlanta and a servant of the Gospel who called this nation to justice. Thank You for his courage and faith. Let justice roll down like waters in our community, and make us people who stand for what is right with love. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-15.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-15.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-15"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-15" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-15" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-15">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-15" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-16">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-16.jpg" alt="Daily prayer card for Saturday, January 16, 2027: What the Lord Requires. He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God? Micah 6:8, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-16">Saturday, January 16, 2027</time></p><h2>What the Lord Requires</h2>
   <blockquote><p>&ldquo;He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?&rdquo;</p><cite>Micah 6:8 (KJV)</cite></blockquote>
   <p class="prayer">Lord, keep our faith simple and strong: do justly, love mercy, walk humbly. Show us where we can be fair, where we can be kind, and where we need to bow low before You. Let our faith be seen in how we live, not just what we say. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-16.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-16.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-16"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-16" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-16" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-16">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-16" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-17">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-17.jpg" alt="Daily prayer card for Sunday, January 17, 2027: Blessed Are the Peacemakers. Blessed are the peacemakers: for they shall be called the children of God. Matthew 5:9, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-17">Sunday, January 17, 2027</time></p><h2>Blessed Are the Peacemakers</h2>
   <blockquote><p>&ldquo;Blessed are the peacemakers: for they shall be called the children of God.&rdquo;</p><cite>Matthew 5:9 (KJV)</cite></blockquote>
   <p class="prayer">Lord, on this Sunday make us peacemakers in our homes, our workplaces, and our city. Where there is conflict, use us to bring calm and reconciliation. Bless our worship today, and prepare our hearts to serve our community tomorrow. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-17.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-17.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-17"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-17" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-17" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-17">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-17" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-18">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-18.jpg" alt="Daily prayer card for Monday, January 18, 2027: Anointed to Serve. The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised. Luke 4:18, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-18">Monday, January 18, 2027</time></p><p class="occ">Martin Luther King Jr. Day / Day of Service</p><h2>Anointed to Serve</h2>
   <blockquote><p>&ldquo;The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised.&rdquo;</p><cite>Luke 4:18 (KJV)</cite></blockquote>
   <p class="prayer">Lord, on this national day of service, we honor Dr. King&#x27;s legacy by serving as Jesus served. Show us the poor to help, the brokenhearted to comfort, and the bruised to lift. Let Believers Choice Ministries be a blessing in Union City, not just on this day but every day. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-18.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-18.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-18"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-18" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-18" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-18">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-18" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-19">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-19.jpg" alt="Daily prayer card for Tuesday, January 19, 2027: Free Indeed. Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage. Galatians 5:1, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-19">Tuesday, January 19, 2027</time></p><h2>Free Indeed</h2>
   <blockquote><p>&ldquo;Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage.&rdquo;</p><cite>Galatians 5:1 (KJV)</cite></blockquote>
   <p class="prayer">Jesus, thank You for the freedom You won for us. Break every chain of fear, shame, addiction, and old patterns. Help us stand firm in the liberty You give. And as we remember those who fought for freedom in our nation, let us never take our liberty for granted. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-19.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-19.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-19"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-19" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-19" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-19">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-19" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-20">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-20.jpg" alt="Daily prayer card for Wednesday, January 20, 2027: My Help Comes from the Lord. I will lift up mine eyes unto the hills, from whence cometh my help. My help cometh from the LORD, which made heaven and earth. Psalm 121:1-2, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-20">Wednesday, January 20, 2027</time></p><h2>My Help Comes from the Lord</h2>
   <blockquote><p>&ldquo;I will lift up mine eyes unto the hills, from whence cometh my help. My help cometh from the LORD, which made heaven and earth.&rdquo;</p><cite>Psalm 121:1-2 (KJV)</cite></blockquote>
   <p class="prayer">Lord, we lift our eyes to You. When help seems far away, remind us that our help comes from the Maker of heaven and earth. Help the student, the caregiver, the small business owner, and the one who is lonely today. We look to You. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-20.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-20.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-20"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-20" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-20" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-20">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-20" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-21">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-21.jpg" alt="Daily prayer card for Thursday, January 21, 2027: Unless the Lord Builds. Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain. Psalm 127:1, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-21">Thursday, January 21, 2027</time></p><h2>Unless the Lord Builds</h2>
   <blockquote><p>&ldquo;Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain.&rdquo;</p><cite>Psalm 127:1 (KJV)</cite></blockquote>
   <p class="prayer">Lord, as we prepare our new church home on Highpoint Road, we ask You to be the builder. Bless every hand that cleans, paints, sets up, and gives. Bless every gift to the building fund, large or small. Let this house be built on prayer and kept by You. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-21.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-21.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-21"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-21" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-21" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-21">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-21" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-22">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-22.jpg" alt="Daily prayer card for Friday, January 22, 2027: The Glory of This House. The glory of this latter house shall be greater than of the former, saith the LORD of hosts: and in this place will I give peace, saith the LORD of hosts. Haggai 2:9, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-22">Friday, January 22, 2027</time></p><h2>The Glory of This House</h2>
   <blockquote><p>&ldquo;The glory of this latter house shall be greater than of the former, saith the LORD of hosts: and in this place will I give peace, saith the LORD of hosts.&rdquo;</p><cite>Haggai 2:9 (KJV)</cite></blockquote>
   <p class="prayer">Lord, tomorrow we open our doors. Let the glory of this house be greater than anything before. Give peace in this place to everyone who walks through the doors. Prepare our volunteers, our guests, and our pastor and First Lady. We are ready for what You will do. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-22.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-22.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-22"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-22" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-22" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-22">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-22" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-23">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-23.jpg" alt="Daily prayer card for Saturday, January 23, 2027: Glad in the House of the Lord. I was glad when they said unto me, Let us go into the house of the LORD. Psalm 122:1, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-23">Saturday, January 23, 2027</time></p><p class="occ">Grand Opening &amp; Church Fellowship</p><h2>Glad in the House of the Lord</h2>
   <blockquote><p>&ldquo;I was glad when they said unto me, Let us go into the house of the LORD.&rdquo;</p><cite>Psalm 122:1 (KJV)</cite></blockquote>
   <p class="prayer">Lord, today is the day! We are glad to go into Your house at 5069 Highpoint Road. Thank You for bringing us from Zoom squares to a home of our own. Bless every guest, every neighbor, and every child who comes today. Let food, fun, and fellowship point to You. To God be the glory! Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-23.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-23.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-23"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-23" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-23" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-23">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-23" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-24">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-24.jpg" alt="Daily prayer card for Sunday, January 24, 2027: Living Stones. Ye also, as lively stones, are built up a spiritual house, an holy priesthood, to offer up spiritual sacrifices, acceptable to God by Jesus Christ. 1 Peter 2:5, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-24">Sunday, January 24, 2027</time></p><p class="occ">First Sunday after our Grand Opening</p><h2>Living Stones</h2>
   <blockquote><p>&ldquo;Ye also, as lively stones, are built up a spiritual house, an holy priesthood, to offer up spiritual sacrifices, acceptable to God by Jesus Christ.&rdquo;</p><cite>1 Peter 2:5 (KJV)</cite></blockquote>
   <p class="prayer">Lord, thank You for our building, but remind us that the church is the people. We are living stones, built together into Your house. Bless our worship today, in person and online. Knit us together in love and use us to build Your Kingdom in Union City. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-24.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-24.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-24"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-24" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-24" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-24">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-24" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-25">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-25.jpg" alt="Daily prayer card for Monday, January 25, 2027: Every Good Gift. Every good gift and every perfect gift is from above, and cometh down from the Father of lights, with whom is no variableness, neither shadow of turning. James 1:17, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-25">Monday, January 25, 2027</time></p><h2>Every Good Gift</h2>
   <blockquote><p>&ldquo;Every good gift and every perfect gift is from above, and cometh down from the Father of lights, with whom is no variableness, neither shadow of turning.&rdquo;</p><cite>James 1:17 (KJV)</cite></blockquote>
   <p class="prayer">Father of lights, every good thing we have comes from You. Thank You for every person who gave, served, prayed, and showed up for our grand opening. Bless them in return. Keep us humble and grateful, knowing You are the source of every blessing. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-25.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-25.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-25"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-25" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-25" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-25">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-25" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-26">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-26.jpg" alt="Daily prayer card for Tuesday, January 26, 2027: Beauty for Ashes. To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they might be called trees of righteousness, the planting of the LORD, that he might be glorified. Isaiah 61:3, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-26">Tuesday, January 26, 2027</time></p><h2>Beauty for Ashes</h2>
   <blockquote><p>&ldquo;To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they might be called trees of righteousness, the planting of the LORD, that he might be glorified.&rdquo;</p><cite>Isaiah 61:3 (KJV)</cite></blockquote>
   <p class="prayer">Lord, for anyone still carrying grief from the holidays, give beauty for ashes and joy for mourning. Lift the spirit of heaviness and clothe us in praise. Plant us deep like strong trees so we can stand through every season, for Your glory. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-26.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-26.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-26"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-26" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-26" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-26">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-26" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-27">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-27.jpg" alt="Daily prayer card for Wednesday, January 27, 2027: Weeping and Joy. For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning. Psalm 30:5, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-27">Wednesday, January 27, 2027</time></p><h2>Weeping and Joy</h2>
   <blockquote><p>&ldquo;For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.&rdquo;</p><cite>Psalm 30:5 (KJV)</cite></blockquote>
   <p class="prayer">Lord, You see every tear. We thank You that weeping is not the end of the story. Joy comes in the morning. For those in a long night of sorrow, hold them close until the sun rises again. Let them feel Your favor and the love of their church family. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-27.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-27.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-27"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-27" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-27" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-27">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-27" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-28">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-28.jpg" alt="Daily prayer card for Thursday, January 28, 2027: Light of the World. Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven. Matthew 5:16, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-28">Thursday, January 28, 2027</time></p><h2>Light of the World</h2>
   <blockquote><p>&ldquo;Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.&rdquo;</p><cite>Matthew 5:16 (KJV)</cite></blockquote>
   <p class="prayer">Lord, let our light shine in Union City. May our neighbors see our good works and glorify You. Show us how to serve the families around our new church: the schools, the seniors, and the young people. Make BCM a lamp on a hill. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-28.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-28.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-28"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-28" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-28" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-28">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-28" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-29">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-29.jpg" alt="Daily prayer card for Friday, January 29, 2027: God Our Unchanging. Jesus Christ the same yesterday, and to day, and for ever. Hebrews 13:8, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-29">Friday, January 29, 2027</time></p><h2>God Our Unchanging</h2>
   <blockquote><p>&ldquo;Jesus Christ the same yesterday, and to day, and for ever.&rdquo;</p><cite>Hebrews 13:8 (KJV)</cite></blockquote>
   <p class="prayer">Jesus, so much has changed for us this year: a new church, new faces, new seasons of life. But You never change. You were faithful yesterday, You are faithful today, and You will be faithful forever. We rest in that truth. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-29.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-29.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-29"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-29" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-29" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-29">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-29" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-30">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-30.jpg" alt="Daily prayer card for Saturday, January 30, 2027: The Blessing. The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace. Numbers 6:24-26, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-30">Saturday, January 30, 2027</time></p><h2>The Blessing</h2>
   <blockquote><p>&ldquo;The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace.&rdquo;</p><cite>Numbers 6:24-26 (KJV)</cite></blockquote>
   <p class="prayer">Lord, we speak this blessing over every member and friend of Believers Choice Ministries: bless them and keep them, shine on them and be gracious to them, lift up Your face toward them and give them peace. Cover their homes, their health, and their children. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-30.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-30.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-30"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-30" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-30" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-30">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-30" rows="3"></textarea>
+  </fieldset></div>
 </li>
 <li class="pr" id="d2027-01-31">
   <img src="../img/prayers/BCM-Daily-Prayer-2027-01-31.jpg" alt="Daily prayer card for Sunday, January 31, 2027: Fullness of Joy. Thou wilt shew me the path of life: in thy presence is fulness of joy; at thy right hand there are pleasures for evermore. Psalm 16:11, KJV." width="1080" height="1350" loading="lazy">
   <div class="tx"><p class="meta"><time datetime="2027-01-31">Sunday, January 31, 2027</time></p><p class="occ">Last Sunday of January</p><h2>Fullness of Joy</h2>
   <blockquote><p>&ldquo;Thou wilt shew me the path of life: in thy presence is fulness of joy; at thy right hand there are pleasures for evermore.&rdquo;</p><cite>Psalm 16:11 (KJV)</cite></blockquote>
   <p class="prayer">Lord, thank You for carrying us from Christmas to our new home. As we worship today, show us the path of life for the months ahead. In Your presence is fullness of joy, and we want more of You. People, purpose, Kingdom impact: we give it all to You. Amen.</p>
-  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-31.jpg" download>Download card</a></div>
+  <a class="btn ghost sm" href="../img/prayers/BCM-Daily-Prayer-2027-01-31.jpg" download>Download card</a>
+  <fieldset class="rv-box" data-review="2027-01-31"><legend>Pastor&rsquo;s review</legend>
+   <label class="opt"><input type="radio" name="r2027-01-31" value="ok"> Approve</label>
+   <label class="opt"><input type="radio" name="r2027-01-31" value="change"> Needs a change</label>
+   <label class="chg" for="n2027-01-31">What should change? <span class="small">(title, verse, or prayer wording)</span></label>
+   <textarea id="n2027-01-31" rows="3"></textarea>
+  </fieldset></div>
 </li>
 </ol>
+<div class="rvbar"><p><b data-count>0</b> of 49 reviewed &middot; <span data-changes>0</span> need changes</p><div class="row"><button type="button" class="btn gold sm" data-send>Send my review</button><button type="button" class="btn ghost sm" data-copyrev>Copy review</button></div><p class="status small" role="status" aria-live="polite" style="flex-basis:100%"></p></div>
 <p class="small" style="margin-top:40px">Landscape photography from Unsplash (free license).</p>
 </main>
 <footer><p>Believers Choice Ministries &middot; People | Purpose | Kingdom Impact &middot; Union City, Georgia</p><p><a href="../privacy/">Privacy &amp; text terms</a> &middot; <a href="../accessibility/">Accessibility</a></p></footer>
+<script>
+(function(){
+var KEY='bcm-prayer-review-v1',TO='gbakersays@gmail.com',st={};
+try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+var boxes=[].slice.call(document.querySelectorAll('[data-review]'));
+function paint(){var n=0,c=0;boxes.forEach(function(b){var d=b.getAttribute('data-review'),v=(st[d]||{}).v;b.classList.toggle('done-ok',v==='ok');b.classList.toggle('done-change',v==='change');if(v)n++;if(v==='change')c++;});
+document.querySelector('[data-count]').textContent=n;document.querySelector('[data-changes]').textContent=c;}
+boxes.forEach(function(b){var d=b.getAttribute('data-review'),s=st[d]||{},ta=b.querySelector('textarea');
+ if(s.v){var r=b.querySelector('input[value="'+s.v+'"]');if(r)r.checked=true}
+ if(s.n)ta.value=s.n;
+ b.addEventListener('change',function(e){if(e.target.type==='radio'){st[d]=st[d]||{};st[d].v=e.target.value;save();paint();if(e.target.value==='change')ta.focus();}});
+ ta.addEventListener('input',function(){st[d]=st[d]||{};st[d].n=ta.value;if(ta.value&&!st[d].v){st[d].v='change';b.querySelector('input[value="change"]').checked=true;}save();paint();});
+});
+function report(){var lines=['Daily prayers review (Dec 14, 2026 to Jan 31, 2027)',''];
+ boxes.forEach(function(b){var d=b.getAttribute('data-review'),li=b.closest('li'),t=li.querySelector('h2').textContent,s=st[d]||{};
+  var tag=s.v==='ok'?'APPROVED':s.v==='change'?'CHANGE':'NOT REVIEWED';
+  lines.push(d+'  '+t+': '+tag+(s.n?'\n    '+s.n.replace(/\n/g,'\n    '):''));});
+ return lines.join('\n');}
+var stt=document.querySelector('.rvbar .status');function say(m){stt.textContent=m;}
+document.querySelector('[data-send]').addEventListener('click',function(){
+ var body=report();
+ location.href='mailto:'+TO+'?subject='+encodeURIComponent('Daily prayers review')+'&body='+encodeURIComponent(body);
+ say('Your email app should open with the review filled in. Tap send. If it does not open, use Copy review and paste it into a text or email.');});
+document.querySelector('[data-copyrev]').addEventListener('click',function(){var t=report();
+ if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){say('Review copied. Paste it into a text or email to Gregory.')},function(){say('Could not copy. Use Send my review instead.')});else say('Could not copy. Use Send my review instead.');});
+paint();
+})();
+</script>
 </body>
 </html>

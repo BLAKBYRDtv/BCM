@@ -14,7 +14,7 @@ POSTS=[
  dict(slug='building-fund',kind='Building Fund',date='December 12, 2026',iso='2026-12-12',noindex=True,
   title='Help us build our new church home',h='Help us build our <em>new church home</em>',
   desc='Believers Choice Ministries has a new home in Union City, GA. A gift of $5, $10, or whatever you can give helps us open the doors on January 23.',
-  img='img/new-home.jpg',imgw=810,imgh=256,alt=HOME_ALT,flyer=False,
+  img='img/new-home.jpg',imgw=1800,imgh=1200,alt=HOME_ALT,flyer=False,
   body=f'''<p class="lead">God has given Believers Choice Ministries its first church home, at 5069 Highpoint Rd in Union City, Georgia. Now we are asking our friends and family to help us finish the work and open the doors.</p>
 <p>We know this is a hard season for many families. That is why no gift is too small. <b>$5, $10, $25, or whatever you can give</b> helps with the building, the grand opening on Saturday, January 23, and the ministry that will grow from this place.</p>
 <ul class="amounts" aria-label="Suggested gifts"><li>$5</li><li>$10</li><li>$25</li><li>$50</li><li>Whatever you can</li></ul>
@@ -55,7 +55,7 @@ POSTS=[
  dict(slug='new-church-home',kind='Announcement',date='December 12, 2026',iso='2026-12-12',
   title='BCM has a new church home!',h='BCM has a new <em>church home!</em>',
   desc='God has opened a door. Believers Choice Ministries now has its first physical home at 5069 Highpoint Rd, Union City, GA.',
-  img='img/new-home.jpg',imgw=810,imgh=256,alt=HOME_ALT,flyer=False,
+  img='img/new-home.jpg',imgw=1800,imgh=1200,alt=HOME_ALT,flyer=False,
   body=f'''<p class="lead">God has opened a door. Believers Choice Ministries now has its first physical home, in Union City, Georgia.</p>
 <address class="facts"><b>5069 Highpoint Rd</b><br>Union City, GA 30291</address>
 <p>This is the &ldquo;new thing&rdquo; we have been praying over since our first service. Thank you to everyone who gave, prayed, and worshipped with us online while we waited.</p>

@@ -420,7 +420,7 @@ main:focus{outline:none}
 .notice b{color:var(--gold-hi)}
 .news-teaser{padding-top:clamp(60px,8vw,110px)}
 .news-feature{display:grid;grid-template-columns:6fr 5fr;gap:clamp(28px,5vw,70px);align-items:center}
-.news-feature .lit,.post-img{aspect-ratio:810/256;border-radius:10px;overflow:hidden;margin:0;border:1px solid var(--line)}
+.news-feature .lit,.post-img{aspect-ratio:3/2;border-radius:10px;overflow:hidden;margin:0;border:1px solid var(--line)}
 .news-feature img,.post-img img{width:100%;height:100%;object-fit:cover;display:block}
 .live-status{display:inline-flex;align-items:center;gap:12px;margin-top:26px;padding:10px 18px;border:1px solid var(--line);border-radius:99px;background:rgba(4,8,23,.6);color:#fff;font-size:15px}
 .live-status .dot{width:10px;height:10px;border-radius:50%;background:var(--mist)}

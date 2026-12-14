@@ -6,6 +6,7 @@ CAL='https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=BCM%20
 YT='https://www.youtube.com/@BelieversCM'
 def btn(href,label,gold=False,ext=True):
     return f'<a class="btn{" gold" if gold else ""}" href="{href}"'+(' target="_blank" rel="noopener"' if ext else '')+f'>{label}{NT if ext else ""}</a>'
+FLY_HB='No Sunday Services flyer from Believers Choice Ministries, with Founder and Senior Pastor Derek Griffin and First Lady Lisa Griffin. No Sunday services December 27, 2026 and January 3, 2027. Worship resumes online Sunday, January 10, 10:00 AM ET, live via Zoom; QR code to join on Zoom. Connect with BCM today: sign in and subscribe on YouTube at @BelieversCM, and follow Believers Choice Ministries on Facebook.'
 FLY_GO='Grand Opening and Church Fellowship flyer. Celebrating the official launch of Believers Choice Ministries. Saturday, January 23, 2027, 12 PM to 3 PM, 5069 High Point Rd., Union City, GA. Food, fun, fellowship and a few surprises. Senior Pastor Derek Griffin and the BCM family invite you to join us as we begin this new journey in Christ Jesus. For more information, contact First Lady Lisa at 404-710-4484.'
 FLY_XM="Christmas Holiday Fellowship flyer. BCM Leadership Team, you're invited. Saturday, December 19, 2026, 5:00 PM, at Pasta Bella Italian-American Family Grill. Hosted by the BCM Executive Board Team. December birthdays and anniversaries: join us as we celebrate our December honorees. See you there, and Merry Christmas to you all."
 HOME_ALT='The new Believers Choice Ministries church building in Union City: a red brick chapel with a white gable entrance, a white cross on the roof, and a wide lawn framed by tall trees'
@@ -65,7 +66,7 @@ POSTS=[
  dict(slug='holiday-schedule',kind='Schedule',date='December 12, 2026',iso='2026-12-12',
   title='Holiday break: no Sunday services December 27 and January 3',h='Holiday break: no Sunday services <em>December 27 and January 3</em>',
   desc='Worship resumes online Sunday, January 10, 2027 at 10:00 AM ET, live on Zoom and YouTube.',
-  img='img/og-share.png',imgw=1200,imgh=630,alt='',flyer=False,
+  img='img/flyer-holiday-break.jpg',imgw=1200,imgh=1500,alt=FLY_HB,flyer=True,
   body=f'''<p class="lead">Worship resumes online <b>Sunday, January 10, 2027 at 10:00 AM ET</b>, live on Zoom and YouTube.</p>
 <p>Use the break to subscribe to our YouTube channel, <a href="{YT}" target="_blank" rel="noopener">@BelieversCM{NT}</a>, and follow Believers Choice Ministries on Facebook.</p>
 <div class="row">{btn("../../#watch","How to watch",True,ext=False)}</div>'''),

@@ -11,6 +11,13 @@ FLY_GO='Grand Opening and Church Fellowship flyer. Celebrating the official laun
 FLY_XM="Christmas Holiday Fellowship flyer. BCM Leadership Team, you're invited. Saturday, December 19, 2026, 5:00 PM, at Pasta Bella Italian-American Family Grill. Hosted by the BCM Executive Board Team. December birthdays and anniversaries: join us as we celebrate our December honorees. See you there, and Merry Christmas to you all."
 HOME_ALT='The new Believers Choice Ministries church building in Union City: a red brick chapel with a white gable entrance, a white cross on the roof, and a wide lawn framed by tall trees'
 POSTS=[
+ dict(slug='merry-christmas',kind='Christmas Greeting',date='December 25, 2026',iso='2026-12-25',
+  title='Merry Christmas & Happy Holidays!',h='Merry Christmas &amp; <em>Happy Holidays!</em>',
+  desc='A Christmas greeting from Pastor Derek and First Lady Lisa. Remember, Jesus is the greatest gift of all!',
+  img='img/christmas-greeting-2026.jpg',imgw=640,imgh=960,alt='Pastor Derek and First Lady Lisa Griffin seated together by a fireplace and a Christmas tree. Merry Christmas and Happy Holidays from Pastor Derek and First Lady Lisa, Believers Choice Ministries.',flyer=True,video='video/christmas-greeting-2026.mp4',
+  body='''<p class="lead">May the love, joy and peace of Jesus Christ fill your hearts and homes this Christmas season. Wishing you and your family a blessed, healthy and prosperous New Year!</p>
+<p class="lead">Remember, Jesus is the greatest gift of all!</p>
+<p>With Love &amp; Blessings,<br><b>Pastor Derek &amp; First Lady Lisa</b><br>Believers Choice Ministries (BCM)</p>'''),
 
  dict(slug='building-fund',kind='Building Fund',date='December 12, 2026',iso='2026-12-12',noindex=True,
   title='Help us build our new church home',h='Help us build our <em>new church home</em>',
@@ -126,7 +133,8 @@ for p in POSTS:
     else:
         cls='flyer' if p['flyer'] else 'photo'
         fig=f'<figure class="{cls}"><img src="../../{p["img"]}" alt="{html.escape(p["alt"],quote=True)}" width="{p["imgw"]}" height="{p["imgh"]}"></figure>'
+    if p.get('video'): fig=f'<figure class="flyer"><video controls playsinline preload="metadata" poster="../../{p["img"]}" width="{p["imgw"]}" height="{p["imgh"]}" aria-label="Video with music, 20 seconds. {html.escape(p["alt"],quote=True)}"><source src="../../{p["video"]}" type="video/mp4"></video></figure>'
     d=os.path.join(ROOT,'news',p['slug']); os.makedirs(d,exist_ok=True)
-    out=TPL.format(BASE=BASE,url=url,figure=fig,robots=('<meta name="robots" content="noindex">\n' if p.get('noindex') else ''),title=html.escape(p['title']),desc=html.escape(p['desc'],quote=True),**{k:v for k,v in p.items() if k not in('title','desc','noindex')})
+    out=TPL.format(BASE=BASE,url=url,figure=fig,robots=('<meta name="robots" content="noindex">\n' if p.get('noindex') else ''),title=html.escape(p['title']),desc=html.escape(p['desc'],quote=True),**{k:v for k,v in p.items() if k not in('title','desc','noindex','video')})
     open(os.path.join(d,'index.html'),'w',encoding='utf-8').write(out)
 print('built',len(POSTS))

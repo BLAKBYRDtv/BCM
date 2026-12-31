@@ -135,11 +135,26 @@
 
   /* ---------- header + menu ---------- */
   var top = $('#top'), menu = $('#menu'), mb = $('#menuBtn');
-  function openMenu() { menu.classList.add('open'); mb.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; }
-  function closeMenu() { menu.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; }
+  function openMenu() { menu.classList.add('open'); mb.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; setTimeout(function () { $('#menuClose').focus(); }, 80); }
+  function closeMenu(back) { var was = menu.classList.contains('open'); menu.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; if (was && back === true) mb.focus(); }
+  menu.addEventListener('keydown', function (e) {
+    if (e.key !== 'Tab') return;
+    var f = $$('a[href],button', menu).filter(function (x) { return x.offsetParent; }), a = f[0], z = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
+    else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
+  });
+  /* pause / play all moving backgrounds (WCAG 2.2.2). The choice is kept on this device. */
+  $$('[data-still-toggle]').forEach(function (b) {
+    var on = document.documentElement.classList.contains('still');
+    if (on) b.textContent = 'Play motion';
+    b.addEventListener('click', function () {
+      try { localStorage.setItem('bcm-still', on ? '0' : '1'); } catch (e) {}
+      location.reload();
+    });
+  });
   mb.addEventListener('click', openMenu);
-  $('#menuClose').addEventListener('click', closeMenu);
-  addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+  $('#menuClose').addEventListener('click', function () { closeMenu(true); });
+  addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(true); });
   $$('#menu a').forEach(function (a) { a.addEventListener('click', function () { setTimeout(closeMenu, 10); }); });
 
   $$('[data-give]').forEach(function (b) {

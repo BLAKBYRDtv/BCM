@@ -625,3 +625,7 @@ a[href^="tel:"]{white-space:nowrap}
 .duo.awards{grid-template-columns:3fr 2fr;align-items:start}
 @media (max-width:640px){.duo.awards{grid-template-columns:1fr}}
 .legal a{display:inline-block}
+.rvision{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(30px,5vw,80px);margin-top:36px}.rvision p{margin-bottom:18px}.rvision b{color:#fff}
+.now-home{margin-top:22px;padding:20px 24px;border:1px solid var(--line);border-radius:8px;font-size:18px;color:#cdd5ee}.now-home b{color:var(--gold-hi)}.now-home a{text-decoration:underline;text-underline-offset:4px;color:#fff}
+@media (max-width:760px){.rvision{grid-template-columns:1fr}}
+#riverdale-vision{background:linear-gradient(180deg,#040817,#0a1230)}

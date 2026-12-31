@@ -1,0 +1,28 @@
+main.wide{max-width:1040px}
+main.wide h1{margin-bottom:12px}
+[hidden]{display:none!important}
+.draft{margin:0 0 30px;padding:14px 20px;border:1px dashed var(--hi);border-radius:10px;color:var(--hi)}
+.one{display:grid;grid-template-columns:minmax(0,430px) 1fr;gap:44px;align-items:start;margin-top:26px}
+.one img{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 16px 50px rgba(0,0,0,.5)}
+.one h1,.one h2{font-size:clamp(34px,4.6vw,52px);line-height:1.1;margin:0 0 20px}
+.occ{margin:-6px 0 12px;color:var(--mist)}
+blockquote{margin:0 0 22px;padding:0 0 0 18px;border-left:2px solid var(--gold)}
+blockquote p{margin:0;font-style:italic;font-size:19px;color:#fff}
+cite{display:block;margin-top:8px;font-style:normal;font-size:15px;letter-spacing:.08em;color:var(--gold)}
+.prayer{font-size:20px;line-height:1.7;color:#eef1f8}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.pn{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;margin-top:50px;padding-top:24px;border-top:1px solid var(--line)}
+.home-call{margin-top:44px;padding:24px 28px;border:1px solid var(--line);border-radius:12px;background:rgba(11,37,89,.45)}.home-call h2{margin:0 0 4px}
+.cat-top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-top:70px}
+.cat-top h2{margin:0;font-size:clamp(30px,4vw,42px)}
+.find{flex:0 1 320px}.find label{display:block;font-size:15px;color:var(--mist);margin-bottom:4px}
+.find input{width:100%;min-height:48px;padding:10px 16px;border-radius:99px;border:1px solid var(--mist);background:rgba(255,255,255,.06);color:#fff;font:inherit}
+.month h3{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:26px;color:var(--gold);margin:36px 0 16px}
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:26px 20px}
+.grid a{display:block;text-decoration:none;color:#fff}
+.grid img{width:100%;height:auto;display:block;border-radius:10px;transition:transform .3s}
+.grid a:hover img{transform:translateY(-4px)}
+.grid span{display:block;margin-top:10px;font-size:15px;color:var(--mist)}.grid b{display:block;font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:21px;line-height:1.2}
+.grid a:hover b{color:var(--hi)}
+@media (max-width:860px){.one{grid-template-columns:1fr;gap:28px}.one figure,.one>img{max-width:460px}.grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.grid{grid-template-columns:repeat(2,1fr);gap:22px 14px}.grid b{font-size:19px}.acts .btn{flex:1 1 100%;justify-content:center}}

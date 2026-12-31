@@ -559,3 +559,7 @@ a[href^="tel:"]{white-space:nowrap}
 
 /* top links collided with the church name on small laptops and tablets */
 @media (max-width:1200px){.navlinks{display:none}}
+
+/* contact card email: always fits the card (".card h3" was overriding its size) */
+.connect-grid aside .card{container-type:inline-size}
+.connect-grid aside .card h3.mail-aside{font-size:min(23px,6.9cqi);white-space:nowrap}

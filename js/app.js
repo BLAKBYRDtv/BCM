@@ -105,6 +105,7 @@
     }
     $$('.page').forEach(function (p) { p.classList.toggle('show', p.getAttribute('data-page') === h); });
     $$('[data-nav]').forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-nav') === h); });
+    if (anchor && anchor.tagName === 'DETAILS') anchor.open = true;
     if (anchor) {
       setTimeout(function () {
         var y = anchor.getBoundingClientRect().top + scrollY - 110;
@@ -202,6 +203,14 @@
 
   /* ---------- prayer partner + membership forms: open the visitor's own email app, message filled in ---------- */
   var CHURCH_EMAIL = 'info@believerschoiceministries.org';
+  /* outreach buttons pre-pick the topic in the outreach form */
+  $$('[data-topic]').forEach(function (a) {
+    a.addEventListener('click', function () { $('#or-topic').value = a.getAttribute('data-topic').replace(/\u2019/g, "'"); });
+  });
+  /* same-page anchors clicked twice still open and scroll */
+  $$('a[href^="#program-"],a[href="#outreach-form"],a[href="#outreach-programs"]').forEach(function (a) {
+    a.addEventListener('click', function () { if (location.hash === a.getAttribute('href')) setTimeout(route, 0); });
+  });
   $$('[data-mailform]').forEach(function (f) {
     var out = $('.ask-done', f);
     f.addEventListener('submit', function (ev) {
@@ -429,7 +438,7 @@
   /* ---------- go ---------- */
   document.body.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href^="#"]');
-    if (a && a.getAttribute('href') === location.hash) { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+    if (a && a.getAttribute('href') === location.hash && PAGES.indexOf(location.hash.slice(1)) > -1) { window.scrollTo({ top: 0, behavior: 'smooth' }); }
   });
   route(); onScroll();
 })();

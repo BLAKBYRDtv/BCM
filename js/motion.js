@@ -94,7 +94,7 @@
           if (h.classList.contains('shine') || h.querySelector('.shine')) return;
           h.classList.add('in');
           SplitText.create(h, {
-            type: 'lines', mask: 'lines', autoSplit: true,
+            type: 'lines', mask: 'lines', linesClass: 'sln', autoSplit: true,
             onSplit: function (self) {
               return gsap.from(self.lines, { yPercent: 115, rotate: 2, duration: 1.1, stagger: 0.1, ease: 'power4.out', scrollTrigger: { trigger: h, start: 'top 88%', once: true } });
             }

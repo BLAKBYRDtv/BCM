@@ -629,3 +629,5 @@ a[href^="tel:"]{white-space:nowrap}
 .now-home{margin-top:22px;padding:20px 24px;border:1px solid var(--line);border-radius:8px;font-size:18px;color:#cdd5ee}.now-home b{color:var(--gold-hi)}.now-home a{text-decoration:underline;text-underline-offset:4px;color:#fff}
 @media (max-width:760px){.rvision{grid-template-columns:1fr}}
 #riverdale-vision{background:linear-gradient(180deg,#040817,#0a1230)}
+/* headline reveal: leave room for the tails of g, y, p */
+.sln-mask{padding:0 .06em .24em 0;margin:0 -.06em -.24em 0}

@@ -61,7 +61,7 @@
     }).join('');
   }
   $$('[data-cta]').forEach(function (el) {
-    el.outerHTML = '<section class="sec cta"><div class="wrap"><div class="eyebrow rv">Sundays 10:00 AM ET &middot; Zoom &amp; YouTube &middot; All are welcome</div><h2 class="rv d1">Come, worship <span class="ital gold-text">with us.</span></h2><div class="row rv d2"><a class="btn gold" href="#watch" data-magnet>Worship live <span class="arr"></span></a><a class="btn line" href="#events" data-magnet>Service details</a></div></div></section>';
+    el.outerHTML = '<section class="sec cta"><div class="wrap"><div class="eyebrow rv">Sundays 10:00 AM ET &middot; <span data-until="2027-01-23T20:00:00Z">Zoom &amp; YouTube</span><span data-from="2027-01-23T20:00:00Z" hidden>Union City &amp; online</span> &middot; All are welcome</div><h2 class="rv d1">Come, worship <span class="ital gold-text">with us.</span></h2><div class="row rv d2"><a class="btn gold" href="#watch" data-magnet>Worship live <span class="arr"></span></a><a class="btn line" href="#events" data-magnet>Service details</a></div></div></section>';
   });
 
   /* statement word splitter */
@@ -282,7 +282,8 @@
     $$('[data-live-status]').forEach(function (el) {
       el.classList.toggle('on', live);
       var t = $('[data-live-text]', el); if (!t || !nx) return;
-      var msg = live ? 'Live now. Join on Zoom or watch on YouTube.' : 'Next service: ' + fmtDay(nx) + ' at 10:00 AM ET';
+      var inPerson = now >= Date.parse('2027-01-23T20:00:00Z');
+      var msg = live ? (inPerson ? 'Live now. Watch on this page.' : 'Live now. Join on Zoom or watch on YouTube.') : 'Next service: ' + fmtDay(nx) + ' at 10:00 AM ET' + (inPerson ? ', in Union City and live here' : '');
       if (t.textContent !== msg) t.textContent = msg;
     });
     if (now > HOLIDAY_NOTICE_UNTIL) $$('[data-holiday]').forEach(function (e) { e.hidden = true; });

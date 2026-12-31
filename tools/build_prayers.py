@@ -55,10 +55,10 @@ def page(path, up, title, desc, img, body, live, wh=(1080, 1350), alt=''):
 <header class="top"><a href="{up}" class="brand"><img src="{up}img/logo-light.png" alt="Believers Choice Ministries home" width="190" height="95"></a><nav aria-label="Site"><a href="{up}daily-prayer/">Daily prayer</a><a href="{up}#watch">Watch live</a><a href="{up}#give">Give</a></nav></header>
 <main id="main" class="wide">
 {draft}{body}
-<section class="home-call" aria-labelledby="hc"><h2 id="hc">Worship with us</h2><p>Sundays at 10:00 AM ET, live on Zoom and YouTube. All are welcome.</p><div class="row" style="margin-top:14px"><a class="btn gold" href="{up}#watch">Worship live</a><a class="btn" href="{up}#connect">Send a prayer request</a><a class="btn" href="{up}">Visit our website</a></div></section>
+<section class="home-call" aria-labelledby="hc"><h2 id="hc">Worship with us</h2><p>Sundays at 10:00 AM ET, <span data-until="2027-01-23T20:00:00Z">live on Zoom and YouTube</span><span data-from="2027-01-23T20:00:00Z" hidden>in Union City and live on our website</span>. All are welcome.</p><div class="row" style="margin-top:14px"><a class="btn gold" href="{up}#watch">Worship live</a><a class="btn" href="{up}#connect">Send a prayer request</a><a class="btn" href="{up}">Visit our website</a></div></section>
 </main>
 <footer><p>Believers Choice Ministries &middot; People | Purpose | Kingdom Impact &middot; Union City, Georgia</p><p><a href="mailto:info@believerschoiceministries.org">info@believerschoiceministries.org</a></p><p><a href="{up}privacy/">Privacy &amp; text terms</a> &middot; <a href="{up}accessibility/">Accessibility</a></p></footer>
-<script src="{up}daily-prayer/prayer.js?v=3"></script>
+<script src="{up}daily-prayer/prayer.js?v=4"></script>
 </body>
 </html>
 ''')

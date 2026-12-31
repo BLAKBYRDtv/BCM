@@ -61,6 +61,7 @@ POSTS=[
   body=f'''<p class="lead">BCM family, we finally have our new church home in Union City, and we are celebrating the official launch of Believers Choice Ministries.</p>
 <address class="facts"><b>Saturday, January 23, 2027</b><br>12:00 to 3:00 PM<br>5069 Highpoint Rd, Union City, GA 30291</address>
 <p>Senior Pastor Derek Griffin and the BCM family invite you to celebrate with us as we begin this new journey in Christ Jesus. Expect food, fun, fellowship, and a few surprises. Bring your friends and family, and help us spread the word so everyone can share this special day.</p>
+<p>Then come back the next morning. Our first worship service in the new church is <b>Sunday, January 24, at 10:00 AM</b>.</p>
 <h2>Questions?</h2><p>Contact First Lady Lisa Griffin at <a href="tel:+14047104484">404-710-4484</a>.</p>
 <div class="row">{btn(CAL,"Add to Google Calendar",True)}{btn(MAP,"Get directions")}</div>'''),
  dict(slug='christmas-fellowship',kind='Leadership Team',date='December 12, 2026',iso='2026-12-12',
@@ -86,7 +87,7 @@ POSTS=[
 <address class="facts"><b>5069 Highpoint Rd</b><br>Union City, GA 30291</address>
 <p>This is the &ldquo;new thing&rdquo; we have been praying over since our first service. Thank you to everyone who gave, prayed, and worshipped with us online while we waited.</p>
 <h2>Grand opening: Saturday, January 23</h2><p>Celebrate with us from 12 to 3 PM. <a href="../grand-opening/">See the grand opening details</a>.</p>
-<h2>Until then, worship continues online</h2><p>Join us every Sunday at 10:00 AM ET on Zoom or YouTube. There are no services on December 27 or January 3; worship resumes online on Sunday, January 10.</p>
+<h2>Until then, worship continues online</h2><p>Join us every Sunday at 10:00 AM ET on Zoom or YouTube. There are no services on December 27 or January 3; worship resumes online on Sunday, January 10. In-person worship begins Sunday, January 24, at 10:00 AM.</p>
 <div class="row">{btn(MAP,"Get directions",True)}{btn("../../#give","Help lay the cornerstone",ext=False)}</div>'''),
  dict(slug='holiday-schedule',kind='Schedule',date='December 12, 2026',iso='2026-12-12',
   title='Holiday break: no Sunday services December 27 and January 3',h='Holiday break: no Sunday services <em>December 27 and January 3</em>',

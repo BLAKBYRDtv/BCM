@@ -2,6 +2,9 @@
   'use strict';
   var B = document.body, LIVE = B.getAttribute('data-live') === '1', CODE = B.getAttribute('data-count') || '';
   var $ = function (s, r) { return (r || document).querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
+  /* wording that changes by itself after the Grand Opening */
+  $$('[data-until]').forEach(function (e) { e.hidden = Date.now() >= Date.parse(e.getAttribute('data-until')); });
+  $$('[data-from]').forEach(function (e) { e.hidden = Date.now() < Date.parse(e.getAttribute('data-from')); });
   /* today's date in Eastern time, YYYY-MM-DD */
   var p = {}; new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
   var today = p.year + '-' + p.month + '-' + p.day;

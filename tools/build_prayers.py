@@ -38,7 +38,7 @@ def page(path, up, title, desc, img, body, live, wh=(1080, 1350), alt=''):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}{img}">
+<meta property="og:image" content="{SITE}{img}?v=2">
 <meta property="og:image:width" content="{wh[0]}">
 <meta property="og:image:height" content="{wh[1]}">
 <meta property="og:image:alt" content="{e(alt or title)}">
@@ -52,13 +52,13 @@ def page(path, up, title, desc, img, body, live, wh=(1080, 1350), alt=''):
 </head>
 <body data-live="{int(live)}" data-count="{CODE if live else ''}">
 <a class="skip" href="#main">Skip to main content</a>
-<header class="top"><a href="{up}" class="brand"><img src="{up}img/logo-full.png" alt="Believers Choice Ministries home" width="150"></a><nav aria-label="Site"><a href="{up}daily-prayer/">Daily prayer</a><a href="{up}#watch">Watch live</a><a href="{up}#give">Give</a></nav></header>
+<header class="top"><a href="{up}" class="brand"><img src="{up}img/logo-light.png" alt="Believers Choice Ministries home" width="190" height="95"></a><nav aria-label="Site"><a href="{up}daily-prayer/">Daily prayer</a><a href="{up}#watch">Watch live</a><a href="{up}#give">Give</a></nav></header>
 <main id="main" class="wide">
 {draft}{body}
 <section class="home-call" aria-labelledby="hc"><h2 id="hc">Worship with us</h2><p>Sundays at 10:00 AM ET, live on Zoom and YouTube. All are welcome.</p><div class="row" style="margin-top:14px"><a class="btn gold" href="{up}#watch">Worship live</a><a class="btn" href="{up}#connect">Send a prayer request</a><a class="btn" href="{up}">Visit our website</a></div></section>
 </main>
 <footer><p>Believers Choice Ministries &middot; People | Purpose | Kingdom Impact &middot; Union City, Georgia</p><p><a href="mailto:info@believerschoiceministries.org">info@believerschoiceministries.org</a></p><p><a href="{up}privacy/">Privacy &amp; text terms</a> &middot; <a href="{up}accessibility/">Accessibility</a></p></footer>
-<script src="{up}daily-prayer/prayer.js?v=1"></script>
+<script src="{up}daily-prayer/prayer.js?v=2"></script>
 </body>
 </html>
 ''')
@@ -84,7 +84,7 @@ for r in rows:
     occ = f'<p class="occ">{e(r["occasion"])}</p>' if r.get('occasion') else ''
     alt = f"Daily prayer card for {long(d)}: {t}. {r['verse']} {r['ref']}, KJV."
     page(f'daily-prayer/{d}', '../../', f'Daily Prayer: {t}', f"{long(d)}. {r['verse']} {r['ref']} (KJV)", card, f'''<article class="one" data-one="{d}" aria-labelledby="t">
-<img src="../../{card}" alt="{e(alt)}" width="1080" height="1350">
+<img src="../../{card}?v=2" alt="{e(alt)}" width="1080" height="1350">
 <div><p class="meta">Daily prayer &middot; <time datetime="{d}">{long(d)}</time></p>{occ}
 <h1 id="t">{e(t)}</h1>
 <blockquote><p>&ldquo;{e(r['verse'])}&rdquo;</p><cite>{r['ref']} (KJV)</cite></blockquote>
@@ -97,7 +97,7 @@ months = {}
 for r in reversed(listed): months.setdefault(date.fromisoformat(r['date']).strftime('%B %Y'), []).append(r)
 cat = ''
 for m, rs in months.items():
-    cat += f'<section class="month"><h3>{m}</h3><ul class="grid">\n' + ''.join(f'''<li data-d="{r['date']}" data-find="{e(' '.join([r['title'], r['ref'], r['verse'], r['prayer'], r.get('occasion') or '', long(r['date'])]).lower())}"><a href="{r['date']}/"><img src="../img/prayers/small/{r['date']}.jpg" alt="" width="400" height="500" loading="lazy"><span>{short(r['date'])}</span><b>{e(r['title'])}</b></a></li>\n''' for r in rs) + '</ul></section>\n'
+    cat += f'<section class="month"><h3>{m}</h3><ul class="grid">\n' + ''.join(f'''<li data-d="{r['date']}" data-find="{e(' '.join([r['title'], r['ref'], r['verse'], r['prayer'], r.get('occasion') or '', long(r['date'])]).lower())}"><a href="{r['date']}/"><img src="../img/prayers/small/{r['date']}.jpg?v=2" alt="" width="400" height="500" loading="lazy"><span>{short(r['date'])}</span><b>{e(r['title'])}</b></a></li>\n''' for r in rs) + '</ul></section>\n'
 data = json.dumps([dict(d=r['date'], l=long(r['date']), t=r['title'], r=r['ref'], v=r['verse'], p=r['prayer']) for r in listed], ensure_ascii=False).replace('<', '\\u003c')
 f = listed[0] if listed else rows[0]
 page('daily-prayer', '../', 'Daily Prayer', 'A short prayer and a Bible verse for every day, from Believers Choice Ministries.', 'img/prayers/BCM-Daily-Prayer-%s.jpg' % f['date'], f'''<h1>Daily <em>Prayer</em></h1>

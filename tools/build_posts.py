@@ -121,7 +121,7 @@ TPL='''<!doctype html>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
-<header class="top"><a href="../../" class="brand"><img src="../../img/logo-full.png" alt="Believers Choice Ministries home" width="150"></a><nav aria-label="Site"><a href="../../#news">All news</a><a href="../../#watch">Watch live</a><a href="../../#give">Give</a></nav></header>
+<header class="top"><a href="../../" class="brand"><img src="../../img/logo-light.png" alt="Believers Choice Ministries home" width="190" height="95"></a><nav aria-label="Site"><a href="../../#news">All news</a><a href="../../#watch">Watch live</a><a href="../../#give">Give</a></nav></header>
 <main id="main">
 <article aria-labelledby="t">
 <p class="meta"><time datetime="{iso}">{date}</time> &middot; {kind}</p>

@@ -64,7 +64,7 @@ def make(r, photo, out):
     probe = ImageDraw.Draw(Image.new('RGB', (W, H)))
     size = 46
     while True:
-        fv = font('BodoniModa-Medium.ttf', size)
+        fv = font('SourceSerif4-SemiBold.ttf', size)
         vlines = wrap(probe, '\u201c' + r['verse'] + '\u201d', fv, W - 170)
         if len(vlines) * int(size * 1.34) <= 320 or size <= 30: break
         size -= 2
@@ -89,7 +89,7 @@ def make(r, photo, out):
     # verse
     size = 46
     while True:
-        fv = font('BodoniModa-Medium.ttf', size)
+        fv = font('SourceSerif4-SemiBold.ttf', size)
         lines = wrap(d, '“' + r['verse'] + '”', fv, W - 170)
         lh = int(size * 1.34); hgt = len(lines) * lh
         if hgt <= 320 or size <= 30: break

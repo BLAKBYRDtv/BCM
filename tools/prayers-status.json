@@ -1,5 +1,5 @@
 {
- "live": false,
- "approved": [],
+ "live": true,
+ "approved": "all",
  "count_code": ""
 }

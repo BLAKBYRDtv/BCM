@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Hanken+Grotesk:wght@400;500;600;700&family=Cinzel:wght@500;600&display=swap">
-<link rel="stylesheet" href="css/style.css?v=1231h" charset="utf-8">
+<link rel="stylesheet" href="css/style.css?v=1231j" charset="utf-8">
 <script>(function(){var r=document.documentElement;r.classList.add('js');var on=false;try{on=localStorage.getItem('bcm-still')==='1'}catch(e){}
 if(on&&window.matchMedia){r.classList.add('still');var m=window.matchMedia.bind(window);window.matchMedia=function(q){return /prefers-reduced-motion/.test(q)?{matches:true,media:q,addEventListener:function(){},removeEventListener:function(){},addListener:function(){},removeListener:function(){}}:m(q)}}})()</script>
 </head>
@@ -56,23 +56,15 @@ if(on&&window.matchMedia){r.classList.add('still');var m=window.matchMedia.bind(
   </div>
 </header>
 
-<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu">
+<div class="menu" id="menu" data-lenis-prevent role="dialog" aria-modal="true" aria-label="Site menu">
   <button class="menu-close" id="menuClose">Close <span aria-hidden="true">&times;</span></button>
   <div class="menu-grid">
     <nav class="menu-main" aria-label="All pages">
-      <a href="#home"><small>Start</small>Home</a>
-      <a href="#story"><small>About</small>Our Story</a>
-      <a href="#pastor"><small>About</small>Pastor Derek Griffin</a>
-      <a href="#first-lady"><small>About</small>First Lady Lisa Griffin</a>
-      <a href="#ministries"><small>Grow</small>Ministries</a>
-      <a href="#discipleship"><small>Grow</small>Discipleship</a>
-      <a href="daily-prayer/" data-prayer-link hidden><small>Pray</small>Daily Prayer</a>
-      <a href="#watch"><small>Online</small>Watch Live</a>
-      <a href="#news"><small>Updates</small>News</a>
-      <a href="#events"><small>Gather</small>Events</a>
-      <a href="#community"><small>Serve</small>Community Outreach</a>
-      <a href="#give"><small>Sow</small>Give</a>
-      <a href="#connect"><small>Reach</small>Connect</a>
+      <a class="menu-home" href="#home">Home</a>
+      <div class="mg"><h2>About us</h2><a href="#story">Our Story</a><a href="#pastor">Pastor Derek Griffin</a><a href="#first-lady">First Lady Lisa Griffin</a></div>
+      <div class="mg"><h2>Worship</h2><a href="#watch">Watch Live</a><a href="daily-prayer/" data-prayer-link hidden>Daily Prayer</a><a href="#events">Events</a><a href="#news">News</a></div>
+      <div class="mg"><h2>Grow</h2><a href="#ministries">Ministries</a><a href="#discipleship">Discipleship</a></div>
+      <div class="mg"><h2>Get involved</h2><a href="#community">Community Outreach</a><a href="#give">Give</a><a href="#connect">Connect</a></div>
     </nav>
     <aside class="menu-side">
       <div class="blk"><div class="site-share"><button type="button" class="btn gold sm" data-site-share>Share this website</button> <button type="button" class="btn line sm" data-site-share data-share-url="https://believerscm.org/give/" data-share-title="Give to Believers Choice Ministries" data-share-text="Give to Believers Choice Ministries in seconds: Givelify, Cash App, Zelle, or check." data-share-label="believerscm.org/give">Share giving link</button><p class="share-note" role="status" aria-live="polite"></p></div></div>
@@ -1062,12 +1054,12 @@ if(on&&window.matchMedia){r.classList.add('still');var m=window.matchMedia.bind(
   </div>
 </footer>
 
-<script src="js/app.js?v=1231h" charset="utf-8"></script>
+<script src="js/app.js?v=1231j" charset="utf-8"></script>
 <script src="js/vendor/gsap.min.js" defer></script>
 <script src="js/vendor/ScrollTrigger.min.js" defer></script>
 <script src="js/vendor/SplitText.min.js" defer></script>
 <script src="js/vendor/lenis.min.js" defer></script>
 <script src="js/scene.js" defer></script>
-<script src="js/motion.js?v=1231h" defer></script>
+<script src="js/motion.js?v=1231j" defer></script>
 </body>
 </html>

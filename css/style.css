@@ -638,3 +638,21 @@ a[href^="tel:"]{white-space:nowrap}
 .tp img{width:100%;height:auto;border-radius:12px;box-shadow:0 20px 60px -20px #000}
 .tp .h2{margin:20px 0;font-size:clamp(36px,5vw,72px)}.tp .row{margin-top:28px}
 @media (max-width:760px){.tp{grid-template-columns:1fr}.tp img{max-width:280px}}
+
+/* menu: scrolls on every device, grouped list that fits a laptop screen */
+.menu{overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding-top:calc(env(safe-area-inset-top,0px) + 84px)}
+.menu-close{position:fixed;z-index:2;min-height:44px;background:var(--ink)}
+.menu-main{display:grid;grid-template-columns:1fr 1fr;gap:30px 40px;align-content:start}
+.menu-main .menu-home{grid-column:1/-1}
+.menu-main a{display:block;font-size:clamp(23px,2.1vw,29px);line-height:1.2;padding:7px 0}
+.menu-main a:hover{transform:translateX(6px)}
+.menu-main a[hidden]{display:none}
+.mg h2{font-family:var(--font-body);font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--gold);margin:0 0 8px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.menu-side .blk{margin-bottom:28px}
+@media (max-width:640px){
+  .menu{padding-top:calc(env(safe-area-inset-top,0px) + 30px)}
+  .menu-main{grid-template-columns:1fr;gap:24px}
+  .menu-main a{font-size:25px;padding:8px 0}
+  .menu-grid{gap:36px}
+}
+.menu .site-share{display:flex;flex-wrap:wrap;gap:12px}.menu .site-share .share-note{flex-basis:100%}.menu .site-share .share-note:empty{display:none}

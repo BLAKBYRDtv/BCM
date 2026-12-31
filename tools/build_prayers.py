@@ -17,6 +17,7 @@ assert re.fullmatch(r'[a-z0-9-]*', CODE)
 ok = lambda d: OK == 'all' or d in OK
 SITE = 'https://believerscm.org/'
 def long(d): x = date.fromisoformat(d); return x.strftime('%A, %B ') + f'{x.day}, {x.year}'
+def dl(d): return long(d).rsplit(',',1)[0]
 def short(d): x = date.fromisoformat(d); return x.strftime('%a, %b ') + str(x.day)
 
 def page(path, up, title, desc, img, body, live, wh=(1080, 1350), alt=''):
@@ -101,7 +102,7 @@ data = json.dumps([dict(d=r['date'], l=long(r['date']), t=r['title'], r=r['ref']
 f = rows[0]
 page('daily-prayer', '../', 'Daily Prayer', 'A short prayer and a Bible verse for every day, from Believers Choice Ministries.', 'img/prayers/BCM-Daily-Prayer-%s.jpg' % f['date'], f'''<h1>Daily <em>Prayer</em></h1>
 <p class="lead">A short prayer and a verse for every day. Read it, pray it, and send it to someone who needs it.</p>
-<p id="soon" class="lead" hidden>Our daily prayers begin soon. Please check back.</p>
+<p id="soon" class="lead" hidden>Our first daily prayer goes up {dl(f["date"])}. Come back then, and every morning after.</p>
 <section class="one" id="today" aria-labelledby="t" hidden>
 <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" width="1080" height="1350">
 <div><p class="meta"><span data-label>Today&rsquo;s prayer</span> &middot; <time></time></p>

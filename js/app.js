@@ -241,8 +241,8 @@
     if (!t.live) return;
     var p = {}; new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
     var now = p.year + '-' + p.month + '-' + p.day, c = t.days.filter(function (x) { return x.d <= now; }).pop();
-    if (!c) return;
     $$('[data-prayer-link]').forEach(function (a) { a.hidden = false; });
+    if (!c) return;
     var s = $('[data-today-prayer]');
     $('[data-tp-img]', s).src = 'img/prayers/small/' + c.d + '.jpg';
     $('[data-tp-day]', s).textContent = c.l; $('[data-tp-title]', s).textContent = c.t;

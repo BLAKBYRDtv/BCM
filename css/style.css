@@ -556,3 +556,6 @@ a[href^="tel:"]{white-space:nowrap}
 .ask .form .form{margin-top:0}
 .launch-ways span strong{font-size:15px;letter-spacing:-.01em}
 @media (min-width:1001px){.launch-ways{grid-template-columns:1fr 1fr 1.25fr 1fr}}
+
+/* top links collided with the church name on small laptops and tablets */
+@media (max-width:1200px){.navlinks{display:none}}

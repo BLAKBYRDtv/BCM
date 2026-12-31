@@ -152,7 +152,7 @@ for p in POSTS:
     else:
         cls='flyer' if p['flyer'] else 'photo'
         fig=f'<figure class="{cls}"><img src="../../{p["img"]}" alt="{html.escape(p["alt"],quote=True)}" width="{p["imgw"]}" height="{p["imgh"]}"></figure>'
-    if p.get('video'): fig=f'<figure class="flyer"><video controls playsinline preload="metadata" poster="../../{p["img"]}" width="{p["imgw"]}" height="{p["imgh"]}" aria-label="Video with music, 20 seconds. {html.escape(p["alt"],quote=True)}"><source src="../../{p["video"]}" type="video/mp4"></video></figure>'
+    if p.get('video'): fig=f'<figure class="flyer"><video controls playsinline preload="metadata" poster="../../{p["img"]}" width="{p["imgw"]}" height="{p["imgh"]}" aria-label="Video with music, 20 seconds. {html.escape(p["alt"],quote=True)}"><source src="../../{p["video"]}" type="video/mp4"><track kind="captions" srclang="en" label="English" src="../../{p["video"][:-4]}.vtt"></video></figure>'
     d=os.path.join(ROOT,'news',p['slug']); os.makedirs(d,exist_ok=True)
     out=TPL.format(BASE=BASE,url=url,figure=fig,robots=('<meta name="robots" content="noindex">\n' if p.get('noindex') else ''),title=html.escape(p['title']),desc=html.escape(p['desc'],quote=True),**{k:v for k,v in p.items() if k not in('title','desc','noindex','video')})
     open(os.path.join(d,'index.html'),'w',encoding='utf-8').write(out)

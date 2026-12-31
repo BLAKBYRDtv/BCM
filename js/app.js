@@ -244,7 +244,7 @@
     $$('[data-prayer-link]').forEach(function (a) { a.hidden = false; });
     if (!c) return;
     var s = $('[data-today-prayer]');
-    $('[data-tp-img]', s).src = 'img/prayers/small/' + c.d + '.jpg?v=2';
+    $('[data-tp-img]', s).src = 'img/prayers/small/' + c.d + '.jpg?v=3';
     $('[data-tp-day]', s).textContent = c.l; $('[data-tp-title]', s).textContent = c.t;
     $('[data-tp-verse]', s).textContent = '\u201c' + c.v + '\u201d ' + c.r + ' (KJV)';
     $$('[data-tp-link]', s).forEach(function (a) { a.href = 'daily-prayer/' + c.d + '/'; });

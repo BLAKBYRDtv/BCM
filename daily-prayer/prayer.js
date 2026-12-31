@@ -58,7 +58,7 @@
     $('time', hero).textContent = cur.l; $('time', hero).setAttribute('datetime', cur.d);
     $('h2', hero).textContent = cur.t; $('blockquote p', hero).textContent = '\u201c' + cur.v + '\u201d'; $('cite', hero).textContent = cur.r + ' (KJV)';
     $('.prayer', hero).textContent = cur.p;
-    var im = $('img', hero); im.src = '../img/prayers/BCM-Daily-Prayer-' + cur.d + '.jpg?v=2'; im.alt = 'Daily prayer card for ' + cur.l + ': ' + cur.t + '.';
+    var im = $('img', hero); im.src = '../img/prayers/BCM-Daily-Prayer-' + cur.d + '.jpg?v=3'; im.alt = 'Daily prayer card for ' + cur.l + ': ' + cur.t + '.';
     var ac = $('[data-actions]', hero); ac.setAttribute('data-day', cur.d); ac.setAttribute('data-title', cur.t); $('[data-dl]', ac).href = im.src;
     wire(ac); hero.hidden = false;
   } else { $('#soon').hidden = false; }

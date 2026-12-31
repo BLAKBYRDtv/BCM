@@ -99,7 +99,7 @@ cat = ''
 for m, rs in months.items():
     cat += f'<section class="month"><h3>{m}</h3><ul class="grid">\n' + ''.join(f'''<li data-d="{r['date']}" data-find="{e(' '.join([r['title'], r['ref'], r['verse'], r['prayer'], r.get('occasion') or '', long(r['date'])]).lower())}"><a href="{r['date']}/"><img src="../img/prayers/small/{r['date']}.jpg" alt="" width="400" height="500" loading="lazy"><span>{short(r['date'])}</span><b>{e(r['title'])}</b></a></li>\n''' for r in rs) + '</ul></section>\n'
 data = json.dumps([dict(d=r['date'], l=long(r['date']), t=r['title'], r=r['ref'], v=r['verse'], p=r['prayer']) for r in listed], ensure_ascii=False).replace('<', '\\u003c')
-f = rows[0]
+f = listed[0] if listed else rows[0]
 page('daily-prayer', '../', 'Daily Prayer', 'A short prayer and a Bible verse for every day, from Believers Choice Ministries.', 'img/prayers/BCM-Daily-Prayer-%s.jpg' % f['date'], f'''<h1>Daily <em>Prayer</em></h1>
 <p class="lead">A short prayer and a verse for every day. Read it, pray it, and send it to someone who needs it.</p>
 <p id="soon" class="lead" hidden>Our first daily prayer goes up {dl(f["date"])}. Come back then, and every morning after.</p>

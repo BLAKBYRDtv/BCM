@@ -11,6 +11,24 @@ FLY_GO='Grand Opening and Church Fellowship flyer. Celebrating the official laun
 FLY_XM="Christmas Holiday Fellowship flyer. BCM Leadership Team, you're invited. Saturday, December 19, 2026, 5:00 PM, at Pasta Bella Italian-American Family Grill. Hosted by the BCM Executive Board Team. December birthdays and anniversaries: join us as we celebrate our December honorees. See you there, and Merry Christmas to you all."
 HOME_ALT='The new Believers Choice Ministries church building in Union City: a red brick chapel with a white gable entrance, a white cross on the roof, and a wide lawn framed by tall trees'
 POSTS=[
+ dict(slug='happy-new-year',kind='New Year Greeting',date='December 31, 2026',iso='2026-12-31',
+  title='Happy New Year from Believers Choice Ministries!',h='Happy New Year from <em>Believers Choice Ministries!</em>',
+  desc='May Christ fill your home with peace in 2027. Join us for our Grand Opening: Saturday, January 23, noon to 3 PM, Union City, GA.',
+  img='img/couple.jpg',imgw=1145,imgh=1374,alt='First Lady Lisa Griffin and Pastor Derek Griffin of Believers Choice Ministries.',flyer=True,
+  body=f'''<p class="lead">May Christ fill your home with peace in 2027. As we officially launch the first week of January, we welcome your prayers and support.</p>
+<address class="facts"><b>Saturday, January 23, 2027</b><br>Noon to 3 PM<br>5069 High Point Road, Union City, GA</address>
+<p>We&rsquo;d love for you to join us! If you&rsquo;d like to give, you&rsquo;re welcome to make a donation in person at our Grand Opening. Your presence is a gift in itself.</p>
+<div class="row">{btn(MAP,"Get directions",True)}{btn("../../#pray-with-bcm","I&rsquo;ll pray with BCM",ext=False)}</div>
+<h2>Ways to give</h2>
+<div class="ways">
+<div class="way"><h3>Givelify</h3><p>Give on our verified Believers Choice Ministries page.</p>{btn("https://www.givelify.com/donate/MTk0OTMxOQ==/selection","Give on Givelify",True)}</div>
+<div class="way"><h3>Cash App</h3><p>Send to <b>$BCMoffering</b>.</p>{btn("https://cash.app/$BCMoffering","Open Cash App")}</div>
+<div class="way"><h3>Zelle</h3><p>In your banking app, send to <b>info@<wbr>believerschoiceministries.org</b></p><button type="button" class="btn" data-copy="info@believerschoiceministries.org">Copy Zelle email</button><p style="margin:12px 0 0"><a href="https://www.zelle.com/get-started" target="_blank" rel="noopener">Find your bank on Zelle{NT}</a></p></div>
+<div class="way"><h3>Mail a check</h3><p><b>75 Washington St., Unit 1004<br>Fairburn, GA 30213</b></p></div>
+</div>
+<p class="memo">Please confirm the recipient before sending your gift. Thank you for supporting our ministry!</p>
+<p>Learn more about our ministry at <a href="../../">believerscm.org</a>.</p>'''),
+
  dict(slug='merry-christmas',kind='Christmas Greeting',date='December 25, 2026',iso='2026-12-25',
   title='Merry Christmas & Happy Holidays!',h='Merry Christmas &amp; <em>Happy Holidays!</em>',
   desc='A Christmas greeting from Pastor Derek and First Lady Lisa. Remember, Jesus is the greatest gift of all!',

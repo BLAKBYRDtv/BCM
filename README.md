@@ -32,3 +32,8 @@ then open http://localhost:8000
   `esbuild src/scene.js --bundle --minify --format=iife --target=es2019 --outfile=js/scene.js` (three installed via npm; alias `three/addons` to `three/examples/jsm`).
 - `js/motion.js` drives Lenis smooth scroll, GSAP ScrollTrigger choreography and scene presets. GSAP, ScrollTrigger, SplitText and Lenis are vendored in `js/vendor/`.
 - Falls back to the plain site for reduced-motion and no-WebGL visitors.
+
+## Launch message (Dec 31, 2026)
+- Home section `#launch` (burgundy on cream). `data-until` / `data-from` attributes swap the Grand Opening copy for the "Come grow with us" copy by themselves on Jan 23, 2027 at 3 PM ET (`dated()` in `js/app.js`)
+- `#pray-with-bcm` and `#ask-membership` forms open the visitor's email app with the message written (`data-mailform`)
+- When `css/style.css` or `js/app.js` changes, raise the `?v=` number in `index.html` so returning visitors get the new files

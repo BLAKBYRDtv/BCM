@@ -176,6 +176,42 @@
     });
   })();
 
+  /* ---------- dated content: data-until hides, data-from shows, at that moment ---------- */
+  function dated() {
+    var now = Date.now();
+    $$('[data-until]').forEach(function (e) { e.hidden = now >= Date.parse(e.getAttribute('data-until')); });
+    $$('[data-from]').forEach(function (e) { e.hidden = now < Date.parse(e.getAttribute('data-from')); });
+  }
+  dated(); setInterval(dated, 60000);
+  $$('[data-year]').forEach(function (e) { e.textContent = new Date().getFullYear(); });
+
+  /* ---------- prayer partner + membership forms: open the visitor's own email app, message filled in ---------- */
+  var CHURCH_EMAIL = 'info@believerschoiceministries.org';
+  $$('[data-mailform]').forEach(function (f) {
+    var out = $('.ask-done', f);
+    f.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var bad = null, why = '';
+      $$('input,textarea,select', f).forEach(function (i) {
+        i.removeAttribute('aria-invalid');
+        var v = i.value.trim();
+        if (!bad && i.required && !v) { bad = i; why = 'Please fill in: ' + f.querySelector('label[for="' + i.id + '"]').textContent + '.'; }
+        else if (!bad && i.type === 'email' && v && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) { bad = i; why = 'Please check the email address, or leave it blank.'; }
+      });
+      if (bad) { bad.setAttribute('aria-invalid', 'true'); out.textContent = why; bad.focus(); return; }
+      var lines = [];
+      new FormData(f).forEach(function (v, k) { if (String(v).trim()) lines.push(k + ': ' + String(v).trim()); });
+      var subject = f.getAttribute('data-mailform'), body = lines.join('\n');
+      out.innerHTML = '<p><b>One more step: press Send in your email app.</b> Your message to BCM is written and ready.</p><p>Email app did not open? Copy the message and send it to <b>' + CHURCH_EMAIL + '</b>.</p><button type="button" class="btn line sm">Copy my message</button>';
+      $('button', out).addEventListener('click', function () {
+        var b = this;
+        if (navigator.clipboard) navigator.clipboard.writeText('To: ' + CHURCH_EMAIL + '\nSubject: ' + subject + '\n\n' + body).then(function () { b.textContent = 'Copied'; }, function () { b.textContent = 'Copy failed'; });
+        else b.textContent = 'Copy failed';
+      });
+      location.href = 'mailto:' + CHURCH_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    });
+  });
+
   /* ---------- share the whole site ---------- */
   $$('[data-site-share]').forEach(function (b) {
     b.addEventListener('click', function () {

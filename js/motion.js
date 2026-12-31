@@ -91,7 +91,7 @@
       /* headlines: masked line reveal */
       if (typeof SplitText !== 'undefined') {
         $$('.h2.rv, .phero h1.rv', pg).forEach(function (h) {
-          if (h.classList.contains('shine') || h.querySelector('.shine')) return;
+          if (h.classList.contains('shine') || h.querySelector('.shine,[data-until]')) return;
           h.classList.add('in');
           SplitText.create(h, {
             type: 'lines', mask: 'lines', linesClass: 'sln', autoSplit: true,

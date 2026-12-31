@@ -656,3 +656,5 @@ a[href^="tel:"]{white-space:nowrap}
   .menu-grid{gap:36px}
 }
 .menu .site-share{display:flex;flex-wrap:wrap;gap:12px}.menu .site-share .share-note{flex-basis:100%}.menu .site-share .share-note:empty{display:none}
+.page[data-page=events] .when{grid-template-columns:1fr 1fr}
+@media (max-width:640px){.page[data-page=events] .when{grid-template-columns:1fr}}

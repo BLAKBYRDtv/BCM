@@ -114,7 +114,7 @@ def make(r, photo, out):
 
 if __name__ == '__main__':
     pdir, odir = sys.argv[1], sys.argv[2]; want = set(sys.argv[3:])
-    rows = [r for r in json.load(open(os.path.join(ROOT, 'tools/daily-prayers-draft.json'))) if r['date'] >= '2026-12-14']
+    rows = [r for r in json.load(open(os.path.join(ROOT, 'tools/daily-prayers-draft.json')))]
     os.makedirs(odir, exist_ok=True)
     for r in rows:
         if want and r['date'] not in want: continue

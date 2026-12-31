@@ -143,7 +143,7 @@ p{margin:0}
 .lit img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
 .lit:hover img{transform:scale(1.045)}
 @media (hover:hover){
- .lit img{filter:brightness(.62) saturate(.85)}
+ .lit img{filter:brightness(.94)}
  .lit::after{content:"";position:absolute;inset:0;background:var(--img) center/cover no-repeat;-webkit-mask-image:radial-gradient(circle 190px at var(--mx,-300px) var(--my,-300px),#000 0,transparent 100%);mask-image:radial-gradient(circle 190px at var(--mx,-300px) var(--my,-300px),#000 0,transparent 100%);transition:transform 1.4s cubic-bezier(.2,.7,.2,1);pointer-events:none}
  .lit:hover::after{transform:scale(1.045)}
 }
@@ -658,3 +658,7 @@ a[href^="tel:"]{white-space:nowrap}
 .menu .site-share{display:flex;flex-wrap:wrap;gap:12px}.menu .site-share .share-note{flex-basis:100%}.menu .site-share .share-note:empty{display:none}
 .page[data-page=events] .when{grid-template-columns:1fr 1fr}
 @media (max-width:640px){.page[data-page=events] .when{grid-template-columns:1fr}}
+/* number row on the pastor and first lady pages (the schedule list style was overriding it) */
+.profile .facts{grid-template-columns:repeat(3,1fr);margin:40px 0;border-bottom:1px solid var(--line)}
+.profile .facts div{display:block;padding:24px 14px 24px 0;border-bottom:0}
+.profile .facts span{display:block;margin-top:10px}

@@ -167,7 +167,7 @@
 
 
   /* ---------- email signup -> Google Sheet (tools/email-signup.gs) ---------- */
-  var SIGNUP_URL = '';
+  var SIGNUP_URL = 'https://script.google.com/macros/s/AKfycbypRZ3w6jmgOmq8-SNBCOMZkVsVVqs6Gz0qpuA-zuM7bqcTCKp6LRvbq7TDlcsyMGdHaQ/exec';
   (function () {
     var f = $('[data-signup]'); if (!f) return;
     var sec = document.getElementById('stay-in-touch');

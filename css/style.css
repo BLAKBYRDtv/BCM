@@ -662,3 +662,8 @@ a[href^="tel:"]{white-space:nowrap}
 .profile .facts{grid-template-columns:repeat(3,1fr);margin:40px 0;border-bottom:1px solid var(--line)}
 .profile .facts div{display:block;padding:24px 14px 24px 0;border-bottom:0}
 .profile .facts span{display:block;margin-top:10px}
+/* signup form: links stay in the sentence, long consent box gets square corners */
+.foot .signup a{display:inline;padding:0;text-decoration:underline;text-underline-offset:3px;color:#fff}
+.signup-form>.chk{align-items:flex-start;border-radius:20px;padding:16px 20px}
+.signup-form>.chk input{flex:0 0 18px;width:18px;height:18px;margin-top:3px}
+@media (max-width:640px){.signup .su-row .btn{width:100%;justify-content:center}}

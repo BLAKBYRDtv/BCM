@@ -1,13 +1,14 @@
 /**
  * Church Google account (bcmadmin2025@gmail.com), script.google.com project "BCM website".
- * 1. Signups: the website form posts {email, interests, phone, sms_ok, page, website(honeypot)} to doPost.
+ * 1. Signups: the website form posts {first, last, email, interests, phone, sms_ok, page, website(honeypot)} to doPost.
  *    Deploy > New deployment > Web app, Execute as: Me, Who has access: Anyone.
  * 2. Nightly prayer email to Pastor Derek, about 6:30 PM Eastern. Run setup() once to make the header row and start it.
- * Sheet columns: Signed up | Email | Interests | Source page | Phone | Text OK
+ * Sheet columns (found by their titles, so they can be moved but not renamed): Signed up | First name | Last name | Email | Interests | Source page | Phone | Text OK
  */
 const ALLOWED = ['Daily prayer', 'Church news & events', 'Sunday service reminders', 'Grand opening updates', 'Volunteering & serving', 'Prayer ministry'];
 
 const SHEET_ID = '1EFdVn6N7I1WHu9c9AeIjvuAYJrd7wu6NCulm2_uaT84';   // the "BCM Email List" Sheet
+const HEADERS = ['Signed up', 'First name', 'Last name', 'Email', 'Interests', 'Source page', 'Phone', 'Text OK'];
 const PASTOR = 'PASTOR_EMAIL_HERE';
 const COPY = 'gbakersays@gmail.com';
 // Date of the prayer : its title. The email goes out the evening before. Jan 2 to 4 were sent from Gregory's Gmail.
@@ -72,9 +73,12 @@ const PRAYERS = {
 function setup() {
   const sh = SpreadsheetApp.openById(SHEET_ID).getSheets()[0];
   if (sh.getLastRow() === 0) {
-    sh.appendRow(['Signed up', 'Email', 'Interests', 'Source page', 'Phone', 'Text OK']);
-    sh.getRange('A1:F1').setFontWeight('bold');
+    sh.appendRow(HEADERS);
+    sh.getRange(1, 1, 1, HEADERS.length).setFontWeight('bold');
     sh.setFrozenRows(1);
+  } else if (sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0].indexOf('First name') < 0) {
+    sh.insertColumnsAfter(1, 2);                                   // older list: make room for names after "Signed up"
+    sh.getRange(1, 2, 1, 2).setValues([['First name', 'Last name']]).setFontWeight('bold');
   }
   const on = ScriptApp.getProjectTriggers().some(function (t) { return t.getHandlerFunction() === 'sendTomorrowsPrayer'; });
   if (!on) ScriptApp.newTrigger('sendTomorrowsPrayer').timeBased().everyDays(1).atHour(18).nearMinute(30).inTimezone('America/New_York').create();
@@ -111,6 +115,7 @@ function doPost(e) {
   if (p.website) return json_({ ok: true });                       // bot trap
   const email = String(p.email || '').trim().toLowerCase().slice(0, 254);
   if (!/^[^\s@=+\-][^\s@]*@[^\s@]+\.[^\s@]{2,}$/.test(email)) return json_({ ok: false, error: 'invalid_email' });
+  const first = name_(p.first), lastName = name_(p.last);
   const picked = String(p.interests || '').split('|').filter(function (i) { return ALLOWED.indexOf(i) > -1; });
   const page = String(p.page || '').replace(/^[=+\-@]/, '').slice(0, 200);
   const phone = String(p.phone || '').replace(/[^0-9+]/g, '').slice(0, 16);
@@ -119,18 +124,27 @@ function doPost(e) {
   lock.waitLock(15000);
   try {
     const sh = SpreadsheetApp.openById(SHEET_ID).getSheets()[0];
-    const last = sh.getLastRow();
-    const emails = last > 1 ? sh.getRange(2, 2, last - 1, 1).getValues().map(function (r) { return String(r[0]).toLowerCase(); }) : [];
-    const row = [new Date(), email, picked.join(', '), page, phone ? "'" + phone : '', smsOk];
+    const width = sh.getLastColumn(), last = sh.getLastRow();
+    const heads = sh.getRange(1, 1, 1, width).getValues()[0];
+    const col = function (h) { return heads.indexOf(h); };
+    const emails = last > 1 ? sh.getRange(2, col('Email') + 1, last - 1, 1).getValues().map(function (r) { return String(r[0]).toLowerCase(); }) : [];
     const i = emails.indexOf(email);
-    if (i > -1) {
-      const old = sh.getRange(i + 2, 1, 1, 6).getValues()[0];
-      row[0] = old[0];                                             // keep the first signup date
-      if (!phone) { row[4] = old[4] ? "'" + old[4] : ''; row[5] = old[5] || 'no'; }  // keep a phone already given
-      sh.getRange(i + 2, 1, 1, 6).setValues([row]);
-    } else sh.appendRow(row);
+    const row = i > -1 ? sh.getRange(i + 2, 1, 1, width).getValues()[0] : heads.map(function () { return ''; });
+    const put = function (h, v) { if (col(h) > -1) row[col(h)] = v; };
+    if (i < 0) put('Signed up', new Date());                       // a repeat signup keeps its first date
+    if (first) put('First name', first);                           // and keeps a name or phone already given
+    if (lastName) put('Last name', lastName);
+    put('Email', email); put('Interests', picked.join(', ')); put('Source page', page);
+    if (phone) { put('Phone', "'" + phone); put('Text OK', smsOk); }
+    else if (i < 0) put('Text OK', 'no');
+    else if (col('Phone') > -1 && row[col('Phone')]) put('Phone', "'" + row[col('Phone')]);
+    if (i > -1) sh.getRange(i + 2, 1, 1, width).setValues([row]); else sh.appendRow(row);
   } finally { lock.releaseLock(); }
   return json_({ ok: true });
+}
+function name_(v) {
+  const n = String(v || '').replace(/[<>"{}\[\]\\|]/g, '').replace(/\s+/g, ' ').replace(/^[\s=+\-@']+/, '').trim().slice(0, 60);
+  return n === n.toLowerCase() ? n.charAt(0).toUpperCase() + n.slice(1) : n;   // "gregory" becomes "Gregory"
 }
 function doGet() { return json_({ ok: true, service: 'BCM email signup' }); }
 function json_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }

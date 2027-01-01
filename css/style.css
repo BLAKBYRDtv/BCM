@@ -667,3 +667,6 @@ a[href^="tel:"]{white-space:nowrap}
 .signup-form>.chk{align-items:flex-start;border-radius:20px;padding:16px 20px}
 .signup-form>.chk input{flex:0 0 18px;width:18px;height:18px;margin-top:3px}
 @media (max-width:640px){.signup .su-row .btn{width:100%;justify-content:center}}
+.su-two{display:grid;grid-template-columns:1fr 1fr;gap:20px 16px}
+.su-two .su-row input{flex:1 1 0;min-width:0;width:100%}
+@media (max-width:640px){.su-two{grid-template-columns:1fr}}

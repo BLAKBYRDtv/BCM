@@ -172,19 +172,21 @@
     var f = $('[data-signup]'); if (!f) return;
     var sec = document.getElementById('stay-in-touch');
     if (!SIGNUP_URL) { if (sec) sec.hidden = true; return; }
-    var st = $('#su-status'), em = $('#su-email'), btn = $('button[type=submit]', f), busy = false;
+    var st = $('#su-status'), em = $('#su-email'), fn = $('#su-first'), ln = $('#su-last'), btn = $('button[type=submit]', f), busy = false;
     function say(t, bad) { st.textContent = t; st.classList.toggle('err', !!bad); }
     f.addEventListener('submit', function (ev) {
       ev.preventDefault(); if (busy) return;
-      var v = (em.value || '').trim();
+      var first = (fn.value || '').trim(), v = (em.value || '').trim();
+      if (!first) { fn.setAttribute('aria-invalid', 'true'); say('Please enter your first name.', true); fn.focus(); return; }
+      fn.removeAttribute('aria-invalid');
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) { em.setAttribute('aria-invalid', 'true'); say('Please enter a valid email address, like name@example.com.', true); em.focus(); return; }
       em.removeAttribute('aria-invalid');
       var ints = $$('input[name=interests]:checked', f).map(function (c) { return c.value; }).join('|');
       var ph = (f.phone.value || '').replace(/[^0-9+]/g, ''); if (ph && ph.replace(/\D/g, '').length < 10) { say('Please enter a 10-digit phone number, or leave it blank.', true); f.phone.focus(); return; }
-      var body = new URLSearchParams({ email: v, interests: ints, phone: ph, sms_ok: (f.sms_ok.checked && ph) ? 'yes' : 'no', page: location.href.split('#')[0] + (location.hash || ''), website: f.website.value });
+      var body = new URLSearchParams({ first: first, last: (ln.value || '').trim(), email: v, interests: ints, phone: ph, sms_ok: (f.sms_ok.checked && ph) ? 'yes' : 'no', page: location.href.split('#')[0] + (location.hash || ''), website: f.website.value });
       busy = true; btn.disabled = true; say('Signing you up\u2026');
       fetch(SIGNUP_URL, { method: 'POST', body: body }).then(function (r) { return r.json(); }).then(function (d) {
-        if (d && d.ok) { say('Thank you! You are on the BCM email list.'); f.reset(); }
+        if (d && d.ok) { say('Thank you, ' + first + '! You are on the BCM email list.'); f.reset(); }
         else say('That email did not look right. Please check it and try again.', true);
       }).catch(function () {
         say('Sorry, we could not sign you up just now. Please try again, or email info@believerschoiceministries.org.', true);
